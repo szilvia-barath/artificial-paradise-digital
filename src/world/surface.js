@@ -32,12 +32,7 @@ export const PHOTO_STAINS = [
   // Room 1's marks (the ceiling water stain, the foot damp under the radiator, the flakes in the
   // niche and the rest) are baked into the wall-marks map: scripts/wall-marks.json, make_wall_marks.mjs.
   // Rooms 2 to 4 keep their stains here until their own step.
-  // Room 2, east wall: grey streaky marks high on the west face of the pillar between the
-  // storage gate and the doorway to Room 3 (x 9.85), perhaps from old fixings (DSC_0061, 0060;
-  // height against the 2.75 m ceiling, along the face from the gate to the doorway's arris; since
-  // model v12 (28 November 2026) the arris is at z 2.35, not 2.557, and the marks keep their share
-  // of the face, 0.11 to 0.79 of it: z 1.80 to 2.22, was 1.82 to 2.38)
-  { box: [9.82, 1.93, 1.80, 9.88, 2.12, 2.22], kind: 'marks', tint: [0.7, 0.71, 0.73], strength: 1, edge: 0.6, tide: 0, seed: 8 },
+  // Room 2's marks (the pier's grey marks, the foot damp, the patch, the pits) are baked too.
   // Room 3: yellow-brown damp along the foot of the north stub's west face (x 15.6, under #9)
   // (DSC_0095, also 0093, 0094, 0096; measured against #9 and the stub's 1.19 m width)
   { box: [15.72, 0, 1.87, 15.78, 0.3, 2.92], kind: 'rising', tint: [0.88, 0.86, 0.76], strength: 0.9, edge: 0.7, tide: 0.25, seed: 9 },
@@ -54,11 +49,11 @@ export const PHOTO_STAINS = [
   { box: [16.45, 1.75, 5.7, 17.65, 2.25, 5.76], kind: 'specks', tint: [0.35, 0.33, 0.3], strength: 1, edge: 0.12, tide: 0, seed: 13 },
 ];
 // The marks map and its face table (scripts/make_wall_marks.mjs). Rooms baked so far run to
-// BAKED_MAX_X metres east (Room 1 and its doorway piers: 5.4); there the three overlays of old
+// BAKED_MAX_X metres east (Rooms 1 and 2: 10.35); there the three overlays of old
 // (damp with a tide line, dirt below pipes, patchy whitewash) give way to the baked marks and
 // the paint character below. Further rooms raise it as each is done.
 const MAX_FACES = 32;
-export const BAKED_MAX_X = 5.4;
+export const BAKED_MAX_X = 10.35;
 export function loadWallMarks(uniforms, manager) {
   new THREE.TextureLoader(manager).load(`${import.meta.env.BASE_URL}tex/wall-marks.png`, (t) => {
     t.colorSpace = THREE.NoColorSpace;
