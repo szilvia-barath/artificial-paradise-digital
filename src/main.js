@@ -102,7 +102,7 @@ scene.add(props.group);
 scene.add(buildParadiseFactory(materials, manager));
 const letItFlow = buildLetItFlow(manager);
 scene.add(letItFlow.group);
-applyPlanAO(materials, arch.segments, { lowPower }); // after props and installations add their footprints
+applyPlanAO(materials, arch.segments, { lowPower, manager }); // after props and installations add their footprints
 const lights = buildLights(scene);
 // switch, off (src/fx/switches.js); loaded only when on, so the bundle does not grow
 if (isOn('probes')) import('./fx/probes.js').then(({ setupProbes }) => setupProbes(renderer, scene, lights));

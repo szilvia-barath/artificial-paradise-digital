@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import MARKS from '../data/wall-marks-faces.json';
 
 // Shader variation for the tiled room surfaces, on top of their textures:
 //  - anti-tiling: a slow noise picks one of eight offsets of the texture and blends between
@@ -28,24 +29,9 @@ export const dirtAlong = (ax, ay, az, bx, by, bz) => PIPES.push([ax, ay, az, bx,
 const MAX_STAINS = 16;
 const KIND = { blotch: 0, rising: 1, hanging: 2, specks: 3, marks: 4 };
 export const PHOTO_STAINS = [
-  // Room 1. The ceiling's water stain in the south-west corner: DSC_0028-0031 (the corner and
-  // #4 Human as Error III below it). Hugs the south wall from the corner to above the east
-  // half of #4 (x 1.9 ±0.3) and reaches 0.65 m (±0.2) out; the ellipse is centred on the wall
-  // line, so only its inner half shows
-  { box: [-0.8, 2.77, 6.35, 1.9, 2.83, 7.65], kind: 'blotch', tint: [0.93, 0.9, 0.8], strength: 1, edge: 0.5, tide: 0.35, seed: 1 },
-  // ... and its faint yellowing on the top of the south wall by the corner (DSC_0030, 0031)
-  { box: [-0.15, 2.62, 6.97, 1.2, 2.8, 7.03], kind: 'hanging', tint: [0.95, 0.93, 0.85], strength: 0.8, edge: 0.6, tide: 0, seed: 2 },
-  // Room 1, east wall (south pier, x 4.85): dark mottled damp along the foot under the radiator
-  // and a brown streak between the radiator's south end and its pipe (DSC_0023, 0024; heights
-  // against the radiator, 0.85 m tall from 0.1 m)
-  { box: [4.82, 0, 5.05, 4.88, 0.12, 6.25], kind: 'rising', tint: [0.65, 0.62, 0.55], strength: 0.9, edge: 0.5, tide: 0.2, seed: 3 },
-  { box: [4.82, 0.16, 6.04, 4.88, 0.48, 6.16], kind: 'blotch', tint: [0.65, 0.62, 0.55], strength: 0.8, edge: 0.6, tide: 0, seed: 4 },
-  // Room 1, street wall: three flakes in the whitewash on the back of the round-vent window's
-  // niche (x -0.37), just above the hydroponic channel (DSC_0011; heights against the sill at
-  // 1.7 m and the radiator top at 0.95 m, along the wall against the 0.92 m window)
-  { box: [-0.4, 1.14, 3.43, -0.34, 1.19, 3.51], kind: 'blotch', tint: [0.87, 0.85, 0.74], strength: 1, edge: 0.7, tide: 0.3, seed: 5 },
-  { box: [-0.4, 1.15, 3.28, -0.34, 1.19, 3.33], kind: 'blotch', tint: [0.87, 0.85, 0.74], strength: 1, edge: 0.7, tide: 0.3, seed: 6 },
-  { box: [-0.4, 1.14, 3.15, -0.34, 1.19, 3.22], kind: 'blotch', tint: [0.87, 0.85, 0.74], strength: 1, edge: 0.7, tide: 0.3, seed: 7 },
+  // Room 1's marks (the ceiling water stain, the foot damp under the radiator, the flakes in the
+  // niche and the rest) are baked into the wall-marks map: scripts/wall-marks.json, make_wall_marks.mjs.
+  // Rooms 2 to 4 keep their stains here until their own step.
   // Room 2, east wall: grey streaky marks high on the west face of the pillar between the
   // storage gate and the doorway to Room 3 (x 9.85), perhaps from old fixings (DSC_0061, 0060;
   // height against the 2.75 m ceiling, along the face from the gate to the doorway's arris; since
@@ -67,6 +53,23 @@ export const PHOTO_STAINS = [
   // 0124; height against the corner's wall height, along the wall only roughly, ±0.5 m)
   { box: [16.45, 1.75, 5.7, 17.65, 2.25, 5.76], kind: 'specks', tint: [0.35, 0.33, 0.3], strength: 1, edge: 0.12, tide: 0, seed: 13 },
 ];
+// The marks map and its face table (scripts/make_wall_marks.mjs). Rooms baked so far run to
+// BAKED_MAX_X metres east (Room 1 and its doorway piers: 5.4); there the three overlays of old
+// (damp with a tide line, dirt below pipes, patchy whitewash) give way to the baked marks and
+// the paint character below. Further rooms raise it as each is done.
+const MAX_FACES = 32;
+export const BAKED_MAX_X = 5.4;
+export function loadWallMarks(uniforms, manager) {
+  new THREE.TextureLoader(manager).load(`${import.meta.env.BASE_URL}tex/wall-marks.png`, (t) => {
+    t.colorSpace = THREE.NoColorSpace;
+    t.flipY = false;
+    t.magFilter = THREE.LinearFilter;
+    t.minFilter = THREE.LinearFilter;
+    t.generateMipmaps = false;
+    t.needsUpdate = true;
+    uniforms.wallMarks.value = t;
+  });
+}
 const STAIN_COUNT = Math.min(PHOTO_STAINS.length, MAX_STAINS);
 
 export function surfaceUniforms() {
@@ -89,7 +92,25 @@ export function surfaceUniforms() {
     tint.push(s ? new THREE.Vector4(...s.tint, s.strength) : new THREE.Vector4(1, 1, 1, 0));
     form.push(s ? new THREE.Vector4(KIND[s.kind], s.edge, s.tide, s.seed) : new THREE.Vector4());
   }
+  const fa = [];
+  const fb = [];
+  const fr = [];
+  for (let i = 0; i < MAX_FACES; i++) {
+    const f = MARKS.faces[i];
+    fa.push(f ? new THREE.Vector4(f.axis, f.look, f.plane, f.tol) : new THREE.Vector4(0, 0, 1e6, 0));
+    fb.push(f ? new THREE.Vector4(f.along[0], f.along[1], f.sec[0], f.sec[1]) : new THREE.Vector4());
+    fr.push(f ? new THREE.Vector4(...f.rect) : new THREE.Vector4());
+  }
+  // until the map has loaded: no marks (tint 1 = 102/255 x 2.5), no pits
+  const blank = new THREE.DataTexture(new Uint8Array([102, 102, 102, 128]), 1, 1, THREE.RGBAFormat);
+  blank.needsUpdate = true;
   return {
+    wallMarks: { value: blank },
+    faceA: { value: fa },
+    faceB: { value: fb },
+    faceRect: { value: fr },
+    faceCount: { value: Math.min(MARKS.faces.length, MAX_FACES) },
+    bakedMaxX: { value: BAKED_MAX_X },
     pipeA: { value: a },
     pipeB: { value: b },
     pipeCount: { value: Math.min(PIPES.length, MAX_PIPES) },
@@ -111,6 +132,12 @@ uniform vec3 stainHi[${MAX_STAINS}];
 uniform vec4 stainTint[${MAX_STAINS}];
 uniform vec4 stainForm[${MAX_STAINS}];
 uniform int stainCount;
+uniform sampler2D wallMarks;
+uniform vec4 faceA[${MAX_FACES}];
+uniform vec4 faceB[${MAX_FACES}];
+uniform vec4 faceRect[${MAX_FACES}];
+uniform int faceCount;
+uniform float bakedMaxX;
 float sHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float sNoise(vec2 p) {
   vec2 i = floor(p);
@@ -152,9 +179,14 @@ export const SURFACE_FRAG = /* glsl */ `
   #else
     vec2 sp = wp.xz;
   #endif
+  // baked rooms (Room 1 so far) take the marks map and the paint character instead of the three
+  // overlays of old; the other rooms keep them until their own step
+  bool baked = wp.x < bakedMaxX;
   // soft drift in tone over a few metres
-  diffuseColor.rgb *= 0.92 + 0.16 * sFbm(sp * 0.33 + 4.0);
+  float drift = sFbm(sp * 0.33 + 4.0);
+  diffuseColor.rgb *= baked ? 0.97 + 0.06 * drift : 0.92 + 0.16 * drift;
   #if AO_KIND == 1
+    if (!baked) {
     #ifdef SURF_WASH
       // whitewash: thick coats hide the brick under the plain colour, thin ones let it show
       float wash = sFbm(sp * vec2(0.9, 1.3) + 11.0);
@@ -191,6 +223,52 @@ export const SURFACE_FRAG = /* glsl */ `
     }
     dirt = clamp(dirt, 0.0, 1.0) * (0.6 + 0.4 * sFbm(sp * 3.0 + 7.0));
     diffuseColor.rgb *= mix(vec3(1.0), vec3(0.58, 0.53, 0.46), dirt);
+    }
+    if (baked) {
+      // the paint's character (DSC_0011-0033: thick brushed coats, uneven from course to course,
+      // a cream that varies slowly): invented in its placement, calibrated on the photographs
+      float c1 = sNoise(vec2(sp.x * 5.0, floor(wp.y / 0.077) * 1.7));
+      float c2 = sFbm(sp * vec2(14.0, 30.0) + 5.0);
+      diffuseColor.rgb *= 0.95 + 0.07 * c1 + 0.05 * c2;
+      diffuseColor.rgb *= mix(vec3(1.0), vec3(1.0, 0.985, 0.94), 0.5 * sFbm(sp * 0.8 + 2.0));
+    }
+  #endif
+  #if AO_KIND != 0
+    if (baked) {
+      // the baked marks (scripts/make_wall_marks.mjs): find the face this point lies on by its
+      // plane and the way it looks, read the map once
+      vec3 gn = normalize(cross(dFdx(wp), dFdy(wp)));
+      vec3 mk = vec3(1.0);
+      float dens = 0.0;
+      for (int i = 0; i < ${MAX_FACES}; i++) {
+        if (i >= faceCount) break;
+        vec4 fa = faceA[i];
+        int ai = int(fa.x + 0.5);
+        if (abs(wp[ai] - fa.z) > fa.w || gn[ai] * fa.y < 0.5) continue;
+        vec4 fb = faceB[i];
+        int bi = ai == 0 ? 2 : 0;
+        int ci = ai == 1 ? 2 : 1;
+        float al = wp[bi];
+        float se = wp[ci];
+        if (al < fb.x || al > fb.y || se < fb.z || se > fb.w) continue;
+        vec2 q = vec2((al - fb.x) / (fb.y - fb.x), ai == 1 ? (se - fb.z) / (fb.w - fb.z) : (fb.w - se) / (fb.w - fb.z));
+        vec4 fr = faceRect[i];
+        vec4 t = textureLod(wallMarks, mix(fr.xy, fr.zw, q), 0.0);
+        mk = t.rgb * 2.5;
+        dens = max(0.0, (t.a - 0.502) * 2.0);
+        break;
+      }
+      diffuseColor.rgb *= mk;
+      // pits and specks in the paint (1-6 mm), a few per square metre; more where the map says
+      vec2 pc = sp / 0.025;
+      vec2 cell = floor(pc);
+      if (sHash(cell + 13.7) < 0.003 + 0.02 * dens) {
+        vec2 o = vec2(sHash(cell + 3.3), sHash(cell + 5.9)) * 0.6 + 0.2;
+        float rad = 0.003 + 0.004 * sHash(cell + 9.7);
+        float dd = length((fract(pc) - o) * 0.025);
+        diffuseColor.rgb *= mix(vec3(1.0), vec3(0.3, 0.26, 0.22), 0.9 * (1.0 - smoothstep(rad * 0.6, rad, dd)));
+      }
+    }
   #endif
   #if AO_KIND != 0
     // stains placed from the photographs (PHOTO_STAINS)
