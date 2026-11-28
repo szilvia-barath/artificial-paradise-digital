@@ -33,27 +33,17 @@ export const PHOTO_STAINS = [
   // niche and the rest) are baked into the wall-marks map: scripts/wall-marks.json, make_wall_marks.mjs.
   // Rooms 2 to 4 keep their stains here until their own step.
   // Room 2's marks (the pier's grey marks, the foot damp, the patch, the pits) are baked too.
-  // Room 3: yellow-brown damp along the foot of the north stub's west face (x 15.6, under #9)
-  // (DSC_0095, also 0093, 0094, 0096; measured against #9 and the stub's 1.19 m width)
-  { box: [15.72, 0, 1.87, 15.78, 0.3, 2.92], kind: 'rising', tint: [0.88, 0.86, 0.76], strength: 0.9, edge: 0.7, tide: 0.25, seed: 9 },
-  // Room 3: dirty whitewash on the lowest four to five courses of the Room 2 / Room 3 north
-  // pillar, its east face (x 10.35) and the doorway's jamb (z 2.35 since model v12, 28 November
-  // 2026; it was 2.557) (DSC_0085, 0084)
-  { box: [10.32, 0, 1.73, 10.38, 0.36, 2.35], kind: 'rising', tint: [0.92, 0.85, 0.74], strength: 1, edge: 0.5, tide: 0.15, seed: 10 },
-  { box: [9.85, 0, 2.32, 10.35, 0.34, 2.38], kind: 'rising', tint: [0.92, 0.85, 0.74], strength: 1, edge: 0.5, tide: 0.15, seed: 11 },
-  // Room 3: a white chip in the grey paint of the north wall's pier, under #8's west edge
-  // (DSC_0088; against the screen's corner and the pier's arris)
-  { box: [11.97, 0.8, 1.7, 12.05, 0.88, 1.76], kind: 'blotch', tint: [2.2, 2.2, 2.05], strength: 1, edge: 0.6, tide: 0, seed: 12 },
+  // Room 3's marks (the stub's foot damp, the dirty pier base and jamb, the white chips) are baked too.
   // Room 4: dark specks high on the south wall's west end (z 5.73) (DSC_0125, also 0123,
   // 0124; height against the corner's wall height, along the wall only roughly, ±0.5 m)
   { box: [16.45, 1.75, 5.7, 17.65, 2.25, 5.76], kind: 'specks', tint: [0.35, 0.33, 0.3], strength: 1, edge: 0.12, tide: 0, seed: 13 },
 ];
 // The marks map and its face table (scripts/make_wall_marks.mjs). Rooms baked so far run to
-// BAKED_MAX_X metres east (Rooms 1 and 2: 10.35); there the three overlays of old
+// BAKED_MAX_X metres east (Rooms 1 to 3: 15.9, just past the stub's face at 15.75); there the three overlays of old
 // (damp with a tide line, dirt below pipes, patchy whitewash) give way to the baked marks and
 // the paint character below. Further rooms raise it as each is done.
 const MAX_FACES = 32;
-export const BAKED_MAX_X = 10.35;
+export const BAKED_MAX_X = 15.9;
 export function loadWallMarks(uniforms, manager) {
   new THREE.TextureLoader(manager).load(`${import.meta.env.BASE_URL}tex/wall-marks.png`, (t) => {
     t.colorSpace = THREE.NoColorSpace;
@@ -133,6 +123,11 @@ uniform vec4 faceB[${MAX_FACES}];
 uniform vec4 faceRect[${MAX_FACES}];
 uniform int faceCount;
 uniform float bakedMaxX;
+float sHash3(vec2 p) {
+  vec3 q = fract(vec3(p.xyx) * 0.1031);
+  q += dot(q, q.yzx + 33.33);
+  return fract((q.x + q.y) * q.z);
+}
 float sHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float sNoise(vec2 p) {
   vec2 i = floor(p);
@@ -254,12 +249,19 @@ export const SURFACE_FRAG = /* glsl */ `
         break;
       }
       diffuseColor.rgb *= mk;
-      // pits and specks in the paint (1-6 mm), a few per square metre; more where the map says
+      // pits and specks in the paint (1-6 mm): a few per square metre on whitewashed brick only
+      // (the materials that wash), more where the map says; flat plaster and ceilings get none
+      // of the base rate
+      #ifdef SURF_WASH
+        float pitBase = 0.003;
+      #else
+        float pitBase = 0.0;
+      #endif
       vec2 pc = sp / 0.025;
       vec2 cell = floor(pc);
-      if (sHash(cell + 13.7) < 0.003 + 0.02 * dens) {
-        vec2 o = vec2(sHash(cell + 3.3), sHash(cell + 5.9)) * 0.6 + 0.2;
-        float rad = 0.003 + 0.004 * sHash(cell + 9.7);
+      if (sHash3(cell) < pitBase + 0.02 * dens) {
+        vec2 o = vec2(sHash3(cell + 3.3), sHash3(cell + 5.9)) * 0.6 + 0.2;
+        float rad = 0.003 + 0.004 * sHash3(cell + 9.7);
         float dd = length((fract(pc) - o) * 0.025);
         diffuseColor.rgb *= mix(vec3(1.0), vec3(0.3, 0.26, 0.22), 0.9 * (1.0 - smoothstep(rad * 0.6, rad, dd)));
       }

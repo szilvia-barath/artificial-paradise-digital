@@ -136,6 +136,81 @@
         0,
         2.75
       ]
+    },
+    {
+      "key": "R3-S",
+      "axis": "z",
+      "plane": 5.73,
+      "tol": 0.12,
+      "look": -1,
+      "along": [
+        10.35,
+        14.95
+      ],
+      "sec": [
+        0,
+        2.9
+      ]
+    },
+    {
+      "key": "R3-N",
+      "axis": "z",
+      "plane": 1.62,
+      "tol": 0.2,
+      "look": 1,
+      "along": [
+        10.35,
+        15.75
+      ],
+      "sec": [
+        0,
+        2.9
+      ]
+    },
+    {
+      "key": "R3-W",
+      "axis": "x",
+      "plane": 10.35,
+      "tol": 0.12,
+      "look": 1,
+      "along": [
+        1.5,
+        6.6
+      ],
+      "sec": [
+        0,
+        2.75
+      ]
+    },
+    {
+      "key": "R3-J",
+      "axis": "z",
+      "plane": 2.35,
+      "tol": 0.12,
+      "look": 1,
+      "along": [
+        9.0,
+        10.35
+      ],
+      "sec": [
+        0,
+        2.75
+      ]
+    },
+    {
+      "key": "R3-T",
+      "axis": "x",
+      "plane": 15.75,
+      "tol": 0.12,
+      "look": -1,
+      "along": [
+        1.73,
+        2.918
+      ],
+      "sec": [
+        0,
+        3.1
+      ]
     }
   ],
   "marks": [
@@ -775,6 +850,270 @@
       "edge": 0.5,
       "seed": 48,
       "status": "measured"
+    },
+    {
+      "id": "PS09",
+      "face": "R3-T",
+      "kind": "rising",
+      "along": [
+        1.87,
+        2.918
+      ],
+      "sec": [
+        0,
+        0.3
+      ],
+      "tint": [
+        0.88,
+        0.86,
+        0.76
+      ],
+      "strength": 0.9,
+      "edge": 0.7,
+      "seed": 9,
+      "status": "measured",
+      "tide": 0.25
+    },
+    {
+      "id": "N39",
+      "face": "R3-T",
+      "kind": "blotch",
+      "along": [
+        1.9,
+        2.4
+      ],
+      "sec": [
+        0.8,
+        1.0
+      ],
+      "tint": [
+        0.92,
+        0.9,
+        0.78
+      ],
+      "strength": 0.7,
+      "edge": 0.7,
+      "seed": 50,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "PS10",
+      "face": "R3-W",
+      "kind": "rising",
+      "along": [
+        1.73,
+        2.35
+      ],
+      "sec": [
+        0,
+        0.36
+      ],
+      "tint": [
+        0.92,
+        0.85,
+        0.74
+      ],
+      "strength": 1,
+      "edge": 0.5,
+      "seed": 10,
+      "status": "measured",
+      "tide": 0.15
+    },
+    {
+      "id": "PS11",
+      "face": "R3-J",
+      "kind": "rising",
+      "along": [
+        9.85,
+        10.35
+      ],
+      "sec": [
+        0,
+        0.34
+      ],
+      "tint": [
+        0.92,
+        0.85,
+        0.74
+      ],
+      "strength": 1,
+      "edge": 0.5,
+      "seed": 11,
+      "status": "inferred",
+      "tide": 0.15
+    },
+    {
+      "id": "PS12",
+      "face": "R3-N",
+      "kind": "blotch",
+      "along": [
+        11.97,
+        12.05
+      ],
+      "sec": [
+        0.8,
+        0.88
+      ],
+      "tint": [
+        2.2,
+        2.2,
+        2.05
+      ],
+      "strength": 1,
+      "edge": 0.6,
+      "seed": 12,
+      "status": "measured",
+      "tide": 0
+    },
+    {
+      "id": "N33",
+      "face": "R3-N",
+      "kind": "blotch",
+      "along": [
+        11.37,
+        11.43
+      ],
+      "sec": [
+        0.77,
+        0.83
+      ],
+      "tint": [
+        2.0,
+        2.0,
+        1.9
+      ],
+      "strength": 1,
+      "edge": 0.6,
+      "seed": 51,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N34",
+      "face": "R3-N",
+      "kind": "density",
+      "along": [
+        11.4,
+        11.9
+      ],
+      "sec": [
+        0.9,
+        1.0
+      ],
+      "strength": 1.0,
+      "edge": 0.5,
+      "seed": 56,
+      "status": "inferred"
+    },
+    {
+      "id": "N30",
+      "face": "R3-S",
+      "kind": "density",
+      "along": [
+        10.9,
+        14.9
+      ],
+      "sec": [
+        0.5,
+        2.5
+      ],
+      "strength": 0.12,
+      "edge": 0.5,
+      "seed": 57,
+      "status": "invented"
+    },
+    {
+      "id": "N31",
+      "face": "R3-S",
+      "kind": "rising",
+      "along": [
+        10.4,
+        10.8
+      ],
+      "sec": [
+        0,
+        0.4
+      ],
+      "tint": [
+        0.95,
+        0.93,
+        0.85
+      ],
+      "strength": 0.6,
+      "edge": 0.8,
+      "seed": 52,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N35",
+      "face": "R3-N",
+      "kind": "rising",
+      "along": [
+        14.9,
+        15.6
+      ],
+      "sec": [
+        0,
+        0.3
+      ],
+      "tint": [
+        0.8,
+        0.76,
+        0.66
+      ],
+      "strength": 0.9,
+      "edge": 0.6,
+      "seed": 53,
+      "status": "inferred",
+      "tide": 0.1
+    },
+    {
+      "id": "N36",
+      "face": "R3-N",
+      "kind": "rising",
+      "along": [
+        10.4,
+        15.6
+      ],
+      "sec": [
+        0,
+        0.05
+      ],
+      "tint": [
+        1.6,
+        1.6,
+        1.55
+      ],
+      "strength": 0.6,
+      "edge": 0.8,
+      "seed": 54,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N37",
+      "face": "R3-N",
+      "kind": "marks",
+      "along": [
+        14.2,
+        14.5
+      ],
+      "sec": [
+        0.9,
+        1.15
+      ],
+      "tint": [
+        1.7,
+        1.7,
+        1.6
+      ],
+      "strength": 0.7,
+      "edge": 0.6,
+      "seed": 55,
+      "status": "inferred",
+      "tide": 0
     }
   ]
 }
