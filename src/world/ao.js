@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { ROOMS, OBSTACLES } from './layout.js';
-import { SURFACE_PARS, SURFACE_FRAG, antiTileBump, surfaceUniforms } from './surface.js';
+import { SURFACE_PARS, SURFACE_FRAG, antiTileBump, surfaceUniforms, loadWallMarks } from './surface.js';
 
 // Baked ambient occlusion from the floor plan, the cheap way to ground the rooms without
 // real-time shadows. One small texture over the plan holds, per point on the floor:
@@ -138,12 +138,13 @@ export function patchPlanAO(material, kind) {
 }
 
 // Bake once the walls and furniture exist, then patch the room materials.
-export function applyPlanAO(materials, segments, { lowPower = false } = {}) {
+export function applyPlanAO(materials, segments, { lowPower = false, manager = null } = {}) {
   const uniforms = {
     ...surfaceUniforms(),
     aoPlan: { value: bake(segments) },
     aoBounds: { value: new THREE.Vector4(B.x0, B.z0, 1 / (B.x1 - B.x0), 1 / (B.z1 - B.z0)) },
   };
+  loadWallMarks(uniforms, manager);
   const groups = {
     floor: ['floor', 'floorGrey', 'floorDark'],
     wall: ['whiteBrick', 'warmBrick', 'greyBrick', 'greyBrickReveal', 'darkBrick', 'rawBrick', 'dimBrick', 'projWall', 'plaster', 'ledge'],
