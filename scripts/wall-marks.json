@@ -211,6 +211,36 @@
         0,
         3.1
       ]
+    },
+    {
+      "key": "R4-N",
+      "axis": "z",
+      "plane": 1.67,
+      "tol": 0.12,
+      "look": 1,
+      "along": [
+        16.05,
+        25.55
+      ],
+      "sec": [
+        0,
+        3.1
+      ]
+    },
+    {
+      "key": "R4-S",
+      "axis": "z",
+      "plane": 5.73,
+      "tol": 0.12,
+      "look": -1,
+      "along": [
+        16.05,
+        25.55
+      ],
+      "sec": [
+        0,
+        3.1
+      ]
     }
   ],
   "marks": [
@@ -1114,6 +1144,178 @@
       "seed": 55,
       "status": "inferred",
       "tide": 0
+    },
+    {
+      "id": "PS13",
+      "face": "R4-S",
+      "kind": "density",
+      "along": [
+        16.45,
+        17.65
+      ],
+      "sec": [
+        1.8,
+        2.4
+      ],
+      "strength": 0.75,
+      "edge": 0.5,
+      "seed": 13,
+      "status": "inferred"
+    },
+    {
+      "id": "N50a",
+      "face": "R4-N",
+      "kind": "blotch",
+      "along": [
+        17.08,
+        17.14
+      ],
+      "sec": [
+        1.48,
+        1.54
+      ],
+      "tint": [
+        2.0,
+        1.9,
+        1.7
+      ],
+      "strength": 1,
+      "edge": 0.6,
+      "seed": 60,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N50b",
+      "face": "R4-N",
+      "kind": "blotch",
+      "along": [
+        17.68,
+        17.74
+      ],
+      "sec": [
+        1.68,
+        1.74
+      ],
+      "tint": [
+        2.0,
+        1.9,
+        1.7
+      ],
+      "strength": 1,
+      "edge": 0.6,
+      "seed": 61,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N50c",
+      "face": "R4-N",
+      "kind": "blotch",
+      "along": [
+        18.35,
+        18.43
+      ],
+      "sec": [
+        1.36,
+        1.42
+      ],
+      "tint": [
+        2.0,
+        1.9,
+        1.7
+      ],
+      "strength": 1,
+      "edge": 0.6,
+      "seed": 62,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N51",
+      "face": "R4-N",
+      "kind": "marks",
+      "along": [
+        17.9,
+        18.2
+      ],
+      "sec": [
+        1.2,
+        1.4
+      ],
+      "tint": [
+        1.7,
+        1.7,
+        1.6
+      ],
+      "strength": 0.8,
+      "edge": 0.6,
+      "seed": 63,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N52",
+      "face": "R4-N",
+      "kind": "rising",
+      "along": [
+        16.05,
+        25.55
+      ],
+      "sec": [
+        0,
+        0.9
+      ],
+      "tint": [
+        1.25,
+        1.25,
+        1.3
+      ],
+      "strength": 0.7,
+      "edge": 0.6,
+      "seed": 64,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N53",
+      "face": "R4-S",
+      "kind": "blotch",
+      "along": [
+        18.1,
+        18.3
+      ],
+      "sec": [
+        2.05,
+        2.25
+      ],
+      "tint": [
+        1.15,
+        1.15,
+        1.1
+      ],
+      "strength": 0.8,
+      "edge": 0.7,
+      "seed": 65,
+      "status": "inferred",
+      "tide": 0
+    },
+    {
+      "id": "N54",
+      "face": "R4-S",
+      "kind": "density",
+      "along": [
+        16.5,
+        17.5
+      ],
+      "sec": [
+        0.2,
+        1.0
+      ],
+      "strength": 0.3,
+      "edge": 0.5,
+      "seed": 66,
+      "status": "invented"
     }
   ]
 }
