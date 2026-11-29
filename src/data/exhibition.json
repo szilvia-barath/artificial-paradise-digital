@@ -184,7 +184,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39, ap-d110); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52, ap-d110).",
         "aspects": [
           {
             "id": "ap-d08",
@@ -229,7 +229,7 @@
           {
             "id": "ap-d110",
             "aspect": "Paradise Factory: the plant's place",
-            "status": "inferred"
+            "status": "measured"
           }
         ]
       }

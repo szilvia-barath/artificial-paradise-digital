@@ -6,7 +6,10 @@ repository is NOT covered by it, is not licensed for reuse, and remains © its a
 
 - The artworks, their reproductions and the artist's videos, with their sound, and the
   3D model of the Paradise Factory plant: © Kristóf Szabó / KristofLab.
-  (public/img, public/video, public/models)
+  (public/img, public/video, public/models/paradise-factory-plant.glb)
+- The 3D models of the Room 1 stairs and of Room 2, made in Blender for this
+  reconstruction: © Szilvia Baráth; the brick textures on them are the artist's
+  redrawn patterns, © Kristóf Szabó. (public/models/r1-stairs.glb, public/models/r2-room.glb)
 - The installation photographs and the documentation videos: © Kristóf Szabó.
   (public/img, public/video)
 - The artist's texts about the works and the exhibition text: © their authors.
