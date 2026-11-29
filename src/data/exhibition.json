@@ -184,7 +184,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39, ap-d110); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52).",
         "aspects": [
           {
             "id": "ap-d08",
@@ -225,6 +225,11 @@
             "id": "ap-d52",
             "aspect": "Videos: silent works",
             "status": "measured"
+          },
+          {
+            "id": "ap-d110",
+            "aspect": "Paradise Factory: the plant's place",
+            "status": "inferred"
           }
         ]
       }
@@ -270,7 +275,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d26, ap-d35, ap-d36); invented (ap-d22); measured (ap-d23, ap-d34).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d26, ap-d35, ap-d36, ap-d109); invented (ap-d22); measured (ap-d23, ap-d34).",
         "aspects": [
           {
             "id": "ap-d08",
@@ -305,6 +310,11 @@
           {
             "id": "ap-d36",
             "aspect": "Paradise Factory: monitor footage",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d109",
+            "aspect": "Works' places checked against the measurement reference",
             "status": "inferred"
           }
         ]
@@ -474,7 +484,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -515,6 +525,11 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -559,7 +574,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -600,6 +615,11 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -641,7 +661,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -677,6 +697,11 @@
             "id": "ap-d52",
             "aspect": "Videos: silent works",
             "status": "measured"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -968,7 +993,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d24); inferred (ap-d25).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d24); inferred (ap-d25, ap-d107, ap-d109).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -988,6 +1013,16 @@
           {
             "id": "ap-d25",
             "aspect": "Paintings: hanging height",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d107",
+            "aspect": "Curtain between Rooms 3 and 4: the gap's width",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d109",
+            "aspect": "Works' places checked against the measurement reference",
             "status": "inferred"
           }
         ]
@@ -1030,7 +1065,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d62); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d62, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -1070,6 +1105,11 @@
           {
             "id": "ap-d62",
             "aspect": "Landscape text at no. 15",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
             "status": "inferred"
           }
         ]
@@ -1269,7 +1309,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63, ap-d87, ap-d109); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -1310,6 +1350,16 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d109",
+            "aspect": "Works' places checked against the measurement reference",
+            "status": "inferred"
           }
         ]
       }
