@@ -724,7 +724,7 @@
       {
         "h": "Planned",
         "p": [
-          "An audio description of the space. A view that shows what in the reconstruction was measured and what was guessed. A test with the NVDA screen reader on Windows."
+          "An audio description of the space. A test with the NVDA screen reader on Windows."
         ]
       },
       {
@@ -738,6 +738,6 @@
         }
       }
     ],
-    "updated": "Statement of 14 November 2026"
+    "updated": "Statement of 29 November 2026"
   }
 }

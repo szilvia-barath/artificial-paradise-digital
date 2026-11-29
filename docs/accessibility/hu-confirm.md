@@ -1,6 +1,6 @@
 # Hungarian strings to check
 
-Every string in `src/i18n/hu.json` that is new or changed since the last check by a Hungarian reader: 156. The assistant wrote them (unless the note beside one says otherwise), impersonal, with the names in `CLAUDE.md`. They are live as they stand; nothing in the interface marks them. The last check was on 14 November 2026, when the reconstructor had worded or confirmed every string then in the file.
+Every string in `src/i18n/hu.json` that is new or changed since the last check by a Hungarian reader: 158. The assistant wrote them (unless the note beside one says otherwise), impersonal, with the names in `CLAUDE.md`. They are live as they stand; nothing in the interface marks them. The last check was on 14 November 2026, when the reconstructor had worded or confirmed every string then in the file.
 
 To check: read each line against its English, correct it in `src/i18n/hu.json` if needed, then run `python3 tests/tools/hu-confirm.py --checked`, which empties this list. `python3 tests/tools/hu-confirm.py --write` rewrites the list; it also checks that both language files have the same keys and that no string carries a `[HU: confirm]` mark.
 
@@ -472,3 +472,9 @@ To check: read each line against its English, correct it in `src/i18n/hu.json` i
 - `accessibility.sections[3].p[10]`
   - HU: Amíg a fókusz a YouTube- vagy a Google Drive-lejátszóban van, az Esc nem zárja be a műnézőt, mert a böngésző a billentyűket a lejátszó keretében tartja: a Tab vagy a Shift+Tab ismételt lenyomásával ki lehet lépni a lejátszóból, és utána az Esc működik, vagy a Bezárás gomb bezárja a műnézőt.
   - EN: Esc does not close the viewer while focus is inside the YouTube or Google Drive player, because the browser keeps the keys inside the player's frame: Tab or Shift+Tab, pressed until focus leaves the player, gets out of it, and then Esc works, or the Close button closes the viewer.
+- `accessibility.sections[4].p[0]`
+  - HU: A tér hangos leírása (audionarráció). Teszt az NVDA képernyőolvasóval, Windowson.
+  - EN: An audio description of the space. A test with the NVDA screen reader on Windows.
+- `accessibility.updated`
+  - HU: A nyilatkozat kelte: 2026. november 29.
+  - EN: Statement of 29 November 2026

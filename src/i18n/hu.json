@@ -722,7 +722,7 @@
       {
         "h": "Tervezett",
         "p": [
-          "A tér hangos leírása (audionarráció). Egy nézet, amely megmutatja, mi mért és mi becsült a rekonstrukcióban. Teszt az NVDA képernyőolvasóval, Windowson."
+          "A tér hangos leírása (audionarráció). Teszt az NVDA képernyőolvasóval, Windowson."
         ]
       },
       {
@@ -736,6 +736,6 @@
         }
       }
     ],
-    "updated": "A nyilatkozat kelte: 2026. november 14."
+    "updated": "A nyilatkozat kelte: 2026. november 29."
   }
 }
