@@ -474,7 +474,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -515,6 +515,11 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -559,7 +564,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -600,6 +605,11 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -641,7 +651,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -677,6 +687,11 @@
             "id": "ap-d52",
             "aspect": "Videos: silent works",
             "status": "measured"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }
@@ -1030,7 +1045,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d62); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22); measured (ap-d23, ap-d52); inferred (ap-d26, ap-d28, ap-d29, ap-d62, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -1070,6 +1085,11 @@
           {
             "id": "ap-d62",
             "aspect": "Landscape text at no. 15",
+            "status": "inferred"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
             "status": "inferred"
           }
         ]
@@ -1269,7 +1289,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63, ap-d87); not recorded (ap-d27).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -1310,6 +1330,11 @@
             "id": "ap-d77",
             "aspect": "Sound: echo on the videos' sound",
             "status": "invented"
+          },
+          {
+            "id": "ap-d87",
+            "aspect": "Screen sizes",
+            "status": "inferred"
           }
         ]
       }

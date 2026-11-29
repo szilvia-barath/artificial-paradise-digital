@@ -4,8 +4,8 @@
     "sheet": "paradata",
     "spreadsheetId": "1Ie77FU_RlFTL8H4XV998ru3IHVdbq24ffNbZrLGd2xc",
     "tab": "paradata_3",
-    "lastChanged": "2026-11-16T13:35:11.981Z",
-    "copied": "2026-11-17",
+    "lastChanged": "2026-11-29T18:37:05.000Z",
+    "copied": "2026-11-29",
     "columns": [
       "decision_id",
       "element",
@@ -30,7 +30,7 @@
       "source_ids": "S05",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 6"
+      "log_ref": "PROGRESS.md line 6 (5040a8f)"
     },
     {
       "decision_id": "ap-d02",
@@ -42,7 +42,7 @@
       "source_ids": "S03; S05",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 6"
+      "log_ref": "PROGRESS.md line 6 (5040a8f)"
     },
     {
       "decision_id": "ap-d03",
@@ -66,19 +66,19 @@
       "source_ids": "S01; S02",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 8"
+      "log_ref": "PROGRESS.md line 8 (5040a8f)"
     },
     {
       "decision_id": "ap-d05",
       "element": "Scale check, whole basement",
       "element_role": "container",
-      "status": "measured",
-      "uncertainty": "0.15 m (0.6%) difference",
-      "evidence_class": "C3",
+      "status": "not applicable",
+      "uncertainty": "",
+      "evidence_class": "",
       "source_ids": "S15",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 7"
+      "log_ref": "PROGRESS.md line 7 (5040a8f); PROGRESS.md, 'Orientation and the OpenStreetMap check', 19 Nov 2026"
     },
     {
       "decision_id": "ap-d06",
@@ -87,22 +87,22 @@
       "status": "inferred",
       "uncertainty": "not recorded",
       "evidence_class": "C3",
-      "source_ids": "S15",
+      "source_ids": "S15; S35",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 7"
+      "log_ref": "PROGRESS.md line 7 (5040a8f); PROGRESS.md, 'Orientation and the OpenStreetMap check', 19 Nov 2026"
     },
     {
       "decision_id": "ap-d07",
       "element": "Room 1 street wall",
       "element_role": "container",
       "status": "inferred",
-      "uncertainty": "not recorded",
+      "uncertainty": "window centres ±0.2 m (Street View); niche ±0.08 m",
       "evidence_class": "C3",
-      "source_ids": "S04",
+      "source_ids": "S04; S01; S35; S36",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 6"
+      "log_ref": "PROGRESS.md line 6 (5040a8f); PROGRESS.md, 'Room 1, the street wall's windows and niches', 19 Nov 2026"
     },
     {
       "decision_id": "ap-d08",
@@ -114,19 +114,19 @@
       "source_ids": "S01; S02; S03; S33",
       "related_ids": "ap-h01 to ap-h06",
       "related_titles": "Wrong Data Landscape Dresden; Human as Error VI; Paradise Factory (installation); Paradise Factory (monitor); Human as Error III; Human as Error I",
-      "log_ref": "PROGRESS.md line 6"
+      "log_ref": "PROGRESS.md line 6 (5040a8f)"
     },
     {
       "decision_id": "ap-d09",
       "element": "Room 1 to Room 2 doorway",
       "element_role": "container",
       "status": "inferred",
-      "uncertainty": "not recorded",
+      "uncertainty": "±0.1 m",
       "evidence_class": "C3",
-      "source_ids": "S01; S02; S33",
+      "source_ids": "S01; S02; S33; S36",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 6"
+      "log_ref": "PROGRESS.md line 6 (5040a8f); PROGRESS.md, 'Room 1 to Room 2 doorway', 19 Nov 2026"
     },
     {
       "decision_id": "ap-d10",
@@ -138,19 +138,19 @@
       "source_ids": "S01; S03",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 36"
+      "log_ref": "PROGRESS.md line 36 (5040a8f)"
     },
     {
       "decision_id": "ap-d11",
       "element": "Outer walls",
       "element_role": "container",
-      "status": "invented",
-      "uncertainty": "If the real walls are 60 to 90 cm, the rooms are up to about 3% shorter than modelled",
-      "evidence_class": "C4",
-      "source_ids": "",
+      "status": "inferred",
+      "uncertainty": "±0.1 m",
+      "evidence_class": "C3",
+      "source_ids": "S01; S15; S36",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 39"
+      "log_ref": "PROGRESS.md line 39 (5040a8f); PROGRESS.md, 'Outer walls, thickness', 19 Nov 2026"
     },
     {
       "decision_id": "ap-d12",
@@ -162,7 +162,7 @@
       "source_ids": "",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 40"
+      "log_ref": "PROGRESS.md line 40 (5040a8f)"
     },
     {
       "decision_id": "ap-d13",
@@ -174,7 +174,7 @@
       "source_ids": "S03",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 8"
+      "log_ref": "PROGRESS.md line 8 (5040a8f)"
     },
     {
       "decision_id": "ap-d14",
@@ -186,7 +186,7 @@
       "source_ids": "S01; S03",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 8; src/world/props.js line 661"
+      "log_ref": "PROGRESS.md line 8 (5040a8f); src/world/props.js line 661"
     },
     {
       "decision_id": "ap-d15",
@@ -198,7 +198,7 @@
       "source_ids": "S01",
       "related_ids": "ap-h18",
       "related_titles": "Let it Flow (wall projection 'Siluett')",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d16",
@@ -210,7 +210,7 @@
       "source_ids": "S01; S04",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d17",
@@ -222,7 +222,7 @@
       "source_ids": "S10; S01",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 14"
+      "log_ref": "PROGRESS.md line 14 (5040a8f)"
     },
     {
       "decision_id": "ap-d18",
@@ -234,7 +234,7 @@
       "source_ids": "S10",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 14"
+      "log_ref": "PROGRESS.md line 14 (5040a8f)"
     },
     {
       "decision_id": "ap-d19",
@@ -246,7 +246,7 @@
       "source_ids": "S01",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 43"
+      "log_ref": "PROGRESS.md line 43 (5040a8f); PROGRESS.md, 'Room 2: the toilet corridor beside the bar, and the room sheet back on the wall beside it', 17 Nov 2026"
     },
     {
       "decision_id": "ap-d20",
@@ -258,7 +258,7 @@
       "source_ids": "S01",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 8"
+      "log_ref": "PROGRESS.md line 8 (5040a8f)"
     },
     {
       "decision_id": "ap-d21",
@@ -294,7 +294,7 @@
       "source_ids": "S03; S05; S33",
       "related_ids": "works.csv",
       "related_titles": "all 17 works",
-      "log_ref": "PROGRESS.md line 9"
+      "log_ref": "PROGRESS.md line 9 (5040a8f)"
     },
     {
       "decision_id": "ap-d24",
@@ -306,7 +306,7 @@
       "source_ids": "S06",
       "related_ids": "ap-w01, 02, 04, 05, 09 to 14",
       "related_titles": "Wrong Data Landscape Dresden; Human as Error VI; Human as Error III; Human as Error I; Wrong Data Landscape Warsaw G24 I; Wrong Data Landscape Warsaw II; Artificial Paradise I; Artificial Paradise II; Artificial Paradise III; Wrong Data Landscape Warsaw G24 II",
-      "log_ref": "PROGRESS.md line 9; scripts/crops.json"
+      "log_ref": "PROGRESS.md line 9 (5040a8f); scripts/crops.json"
     },
     {
       "decision_id": "ap-d25",
@@ -318,7 +318,7 @@
       "source_ids": "S01; S02",
       "related_ids": "hang.csv",
       "related_titles": "all placed works",
-      "log_ref": "PROGRESS.md line 38"
+      "log_ref": "PROGRESS.md line 38 (5040a8f)"
     },
     {
       "decision_id": "ap-d26",
@@ -330,7 +330,7 @@
       "source_ids": "S01",
       "related_ids": "hang.csv",
       "related_titles": "all placed works",
-      "log_ref": "PROGRESS.md line 38"
+      "log_ref": "PROGRESS.md line 38 (5040a8f)"
     },
     {
       "decision_id": "ap-d27",
@@ -349,12 +349,12 @@
       "element": "Wiena videos: display",
       "element_role": "artwork",
       "status": "inferred",
-      "uncertainty": "how much was cut at top and bottom is not known",
+      "uncertainty": "how much the artist cut at top and bottom is not known",
       "evidence_class": "C3",
       "source_ids": "S01; S07",
       "related_ids": "ap-w08; ap-w15",
       "related_titles": "Wiena Wrong Landscape I; Wiena Wrong Landscape II",
-      "log_ref": "scripts/make_videos.sh, comment on the Wiena files"
+      "log_ref": "scripts/make_videos.sh, comment on the Wiena files; PROGRESS.md, 'Wiena Wrong Landscape I and II (nos 8 and 15)', 18 Nov 2026"
     },
     {
       "decision_id": "ap-d29",
@@ -366,7 +366,7 @@
       "source_ids": "S03; S01; S07",
       "related_ids": "ap-w08; ap-w15",
       "related_titles": "Wiena Wrong Landscape I; Wiena Wrong Landscape II",
-      "log_ref": "PROGRESS.md line 21; commit 8e65d73"
+      "log_ref": "PROGRESS.md line 21 (5040a8f); commit 8e65d73"
     },
     {
       "decision_id": "ap-d30",
@@ -378,7 +378,7 @@
       "source_ids": "S18",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 19"
+      "log_ref": "PROGRESS.md line 19 (5040a8f)"
     },
     {
       "decision_id": "ap-d31",
@@ -390,7 +390,7 @@
       "source_ids": "S05",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 41"
+      "log_ref": "PROGRESS.md line 41 (5040a8f)"
     },
     {
       "decision_id": "ap-d32",
@@ -402,7 +402,7 @@
       "source_ids": "S03; S07",
       "related_ids": "ap-w03; ap-w16",
       "related_titles": "Paradise Factory; Let it Flow",
-      "log_ref": "PROGRESS.md line 33"
+      "log_ref": "PROGRESS.md line 33 (5040a8f)"
     },
     {
       "decision_id": "ap-d33",
@@ -414,7 +414,7 @@
       "source_ids": "S13; S07",
       "related_ids": "ap-w06; ap-w07",
       "related_titles": "Artificial Paradise - Singapore; Artificial Paradise - The Eden project",
-      "log_ref": "Instruction from Szilvia Szerena Barath, 12 Nov 2026"
+      "log_ref": "Instruction from Szilvia Baráth, 12 Nov 2026"
     },
     {
       "decision_id": "ap-d34",
@@ -438,7 +438,7 @@
       "source_ids": "S04; S07",
       "related_ids": "ap-h04",
       "related_titles": "Paradise Factory (monitor)",
-      "log_ref": "PROGRESS.md line 10"
+      "log_ref": "PROGRESS.md line 10 (5040a8f)"
     },
     {
       "decision_id": "ap-d36",
@@ -450,7 +450,7 @@
       "source_ids": "S07",
       "related_ids": "ap-h04",
       "related_titles": "Paradise Factory (monitor)",
-      "log_ref": "PROGRESS.md line 10"
+      "log_ref": "PROGRESS.md line 10 (5040a8f)"
     },
     {
       "decision_id": "ap-d37",
@@ -462,7 +462,7 @@
       "source_ids": "S08",
       "related_ids": "ap-h03",
       "related_titles": "Paradise Factory (installation)",
-      "log_ref": "PROGRESS.md line 10; scripts/make_plant.mjs"
+      "log_ref": "PROGRESS.md line 10 (5040a8f); scripts/make_plant.mjs"
     },
     {
       "decision_id": "ap-d38",
@@ -474,7 +474,7 @@
       "source_ids": "S02",
       "related_ids": "ap-h03",
       "related_titles": "Paradise Factory (installation)",
-      "log_ref": "PROGRESS.md line 10"
+      "log_ref": "PROGRESS.md line 10 (5040a8f)"
     },
     {
       "decision_id": "ap-d39",
@@ -486,7 +486,7 @@
       "source_ids": "S04; S07",
       "related_ids": "ap-h03",
       "related_titles": "Paradise Factory (installation)",
-      "log_ref": "PROGRESS.md line 10"
+      "log_ref": "PROGRESS.md line 10 (5040a8f)"
     },
     {
       "decision_id": "ap-d40",
@@ -498,19 +498,19 @@
       "source_ids": "S01; S04; S07",
       "related_ids": "ap-h17 to ap-h19",
       "related_titles": "Let it Flow (installation); Let it Flow (wall projection 'Siluett'); Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d41",
       "element": "Let it Flow: wall projection size",
       "element_role": "artwork",
       "status": "inferred",
-      "uncertainty": "not recorded",
+      "uncertainty": "height within the ±0.05 m of the measurement on DSC_0113",
       "evidence_class": "C3",
       "source_ids": "S01",
       "related_ids": "ap-h18",
       "related_titles": "Let it Flow (wall projection 'Siluett')",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f); PROGRESS.md, 'Let it Flow (19 November 2026, answer 7)'"
     },
     {
       "decision_id": "ap-d42",
@@ -529,12 +529,12 @@
       "element": "Let it Flow: river outline",
       "element_role": "artwork",
       "status": "inferred",
-      "uncertainty": "1.2 m against the photograph, where the river measures 3.55 m; the artist says 4.74 m is right (Q05, 16 Nov 2026)",
+      "uncertainty": "4.0 to 4.2 m",
       "evidence_class": "C1",
       "source_ids": "S09; S04; S07",
       "related_ids": "ap-h17",
       "related_titles": "Let it Flow (installation)",
-      "log_ref": "PROGRESS.md line 11; src/data/river.json"
+      "log_ref": "PROGRESS.md line 11 (5040a8f); PROGRESS.md, 'Let it Flow, the plastic river's length', 17 Nov 2026; commit 45934cc"
     },
     {
       "decision_id": "ap-d44",
@@ -546,7 +546,7 @@
       "source_ids": "S04",
       "related_ids": "ap-h17",
       "related_titles": "Let it Flow (installation)",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d45",
@@ -555,10 +555,10 @@
       "status": "inferred",
       "uncertainty": "not recorded",
       "evidence_class": "C3",
-      "source_ids": "S04; S18",
+      "source_ids": "S04; S07; S18",
       "related_ids": "ap-h19",
       "related_titles": "Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 41; src/data/river.json"
+      "log_ref": "PROGRESS.md line 41 (5040a8f); PROGRESS.md, Decision 4, 17 Nov 2026, and 'Let it Flow, the floor projection, refitted', 18 Nov 2026; commits 45934cc, 087d424"
     },
     {
       "decision_id": "ap-d46",
@@ -570,7 +570,7 @@
       "source_ids": "S04; S07",
       "related_ids": "ap-h17; ap-h19",
       "related_titles": "Let it Flow (installation); Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d47",
@@ -582,7 +582,7 @@
       "source_ids": "S07",
       "related_ids": "ap-h19",
       "related_titles": "Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 11"
+      "log_ref": "PROGRESS.md line 11 (5040a8f)"
     },
     {
       "decision_id": "ap-d48",
@@ -618,7 +618,7 @@
       "source_ids": "S07",
       "related_ids": "ap-h19",
       "related_titles": "Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 12"
+      "log_ref": "PROGRESS.md line 12 (5040a8f)"
     },
     {
       "decision_id": "ap-d51",
@@ -642,7 +642,7 @@
       "source_ids": "S07",
       "related_ids": "ap-w03; ap-w08; ap-w15; ap-h19",
       "related_titles": "Paradise Factory; Wiena Wrong Landscape I; Wiena Wrong Landscape II; Let it Flow (floor projection)",
-      "log_ref": "PROGRESS.md line 13"
+      "log_ref": "PROGRESS.md line 13 (5040a8f)"
     },
     {
       "decision_id": "ap-d53",
@@ -654,7 +654,7 @@
       "source_ids": "",
       "related_ids": "ap-w06; ap-w07; ap-w17; ap-h18",
       "related_titles": "Artificial Paradise - Singapore; Artificial Paradise - The Eden project; Natural Life; Let it Flow (wall projection 'Siluett')",
-      "log_ref": "PROGRESS.md line 13"
+      "log_ref": "PROGRESS.md line 13 (5040a8f)"
     },
     {
       "decision_id": "ap-d54",
@@ -678,7 +678,7 @@
       "source_ids": "S01",
       "related_ids": "ap-h02",
       "related_titles": "Human as Error VI",
-      "log_ref": "PROGRESS.md line 6; first prompt (Oct 2026)"
+      "log_ref": "PROGRESS.md line 6 (5040a8f); first prompt (Oct 2026)"
     },
     {
       "decision_id": "ap-d56",
@@ -702,7 +702,7 @@
       "source_ids": "S30",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 15; first prompt (Oct 2026)"
+      "log_ref": "PROGRESS.md line 15 (5040a8f); first prompt (Oct 2026)"
     },
     {
       "decision_id": "ap-d58",
@@ -714,7 +714,7 @@
       "source_ids": "",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 21"
+      "log_ref": "PROGRESS.md line 21 (5040a8f)"
     },
     {
       "decision_id": "ap-d59",
@@ -726,7 +726,7 @@
       "source_ids": "S30",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 15; src/fx/post.js; docs/design/rendering-proposal.md, option 7 (wip/a11y-pilot)"
+      "log_ref": "PROGRESS.md line 15 (5040a8f); src/fx/post.js; docs/design/rendering-proposal.md, option 7 (wip/a11y-pilot)"
     },
     {
       "decision_id": "ap-d60",
@@ -738,7 +738,7 @@
       "source_ids": "S21",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 17"
+      "log_ref": "PROGRESS.md line 17 (5040a8f)"
     },
     {
       "decision_id": "ap-d61",
@@ -750,7 +750,7 @@
       "source_ids": "S13",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 21"
+      "log_ref": "PROGRESS.md line 21 (5040a8f)"
     },
     {
       "decision_id": "ap-d62",
@@ -762,7 +762,7 @@
       "source_ids": "S13",
       "related_ids": "ap-w15",
       "related_titles": "Wiena Wrong Landscape II",
-      "log_ref": "PROGRESS.md line 21"
+      "log_ref": "PROGRESS.md line 21 (5040a8f)"
     },
     {
       "decision_id": "ap-d63",
@@ -774,7 +774,7 @@
       "source_ids": "S17",
       "related_ids": "ap-w17",
       "related_titles": "Natural Life",
-      "log_ref": "PROGRESS.md line 23"
+      "log_ref": "PROGRESS.md line 23 (5040a8f)"
     },
     {
       "decision_id": "ap-d64",
@@ -786,7 +786,7 @@
       "source_ids": "S13",
       "related_ids": "ap-w02; ap-w04; ap-w05",
       "related_titles": "Human as Error VI; Human as Error III; Human as Error I",
-      "log_ref": "PROGRESS.md line 33"
+      "log_ref": "PROGRESS.md line 33 (5040a8f)"
     },
     {
       "decision_id": "ap-d65",
@@ -798,7 +798,7 @@
       "source_ids": "S11; S30",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 37; first prompt (Oct 2026)"
+      "log_ref": "PROGRESS.md line 37 (5040a8f); first prompt (Oct 2026)"
     },
     {
       "decision_id": "ap-d66",
@@ -810,7 +810,7 @@
       "source_ids": "S12; S13",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 28"
+      "log_ref": "PROGRESS.md line 28 (5040a8f)"
     },
     {
       "decision_id": "ap-d67",
@@ -822,7 +822,7 @@
       "source_ids": "S14; S11",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 42"
+      "log_ref": "PROGRESS.md line 42 (5040a8f)"
     },
     {
       "decision_id": "ap-d68",
@@ -834,7 +834,7 @@
       "source_ids": "S04",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 33"
+      "log_ref": "PROGRESS.md line 33 (5040a8f)"
     },
     {
       "decision_id": "ap-d69",
@@ -846,7 +846,7 @@
       "source_ids": "",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 44; Git history of both repositories"
+      "log_ref": "PROGRESS.md line 44 (5040a8f); Git history of both repositories"
     },
     {
       "decision_id": "ap-d70",
@@ -858,7 +858,7 @@
       "source_ids": "",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "Szilvia Szerena Barath, 11 Nov 2026"
+      "log_ref": "Szilvia Baráth, 11 Nov 2026"
     },
     {
       "decision_id": "ap-d71",
@@ -904,7 +904,7 @@
       "uncertainty": "",
       "evidence_class": "C4",
       "source_ids": "",
-      "related_ids": "",
+      "related_ids": "ap-d89; ap-d90; ap-d91; ap-d92; ap-d93; ap-d94; ap-d95; ap-d96; ap-d99",
       "related_titles": "",
       "log_ref": "src/world/surface.js; commits 8d166ea, 4bdaa4a, a6d3e5d"
     },
@@ -918,7 +918,7 @@
       "source_ids": "",
       "related_ids": "",
       "related_titles": "",
-      "log_ref": "PROGRESS.md line 20; src/world/ao.js"
+      "log_ref": "PROGRESS.md line 20 (5040a8f); src/world/ao.js"
     },
     {
       "decision_id": "ap-d76",
@@ -991,6 +991,222 @@
       "related_ids": "ap-h18",
       "related_titles": "Let it Flow (wall projection 'Siluett')",
       "log_ref": "PROGRESS.md decision log (13 Nov 2026); commit ceba631 (added); commit 30aaa0d (removed)"
+    },
+    {
+      "decision_id": "ap-d82",
+      "element": "Room 1 stairs, landing and street door",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "The step count (9) is inferred: 7 treads are visible, the top two hidden. Bricks ±2 cm, walls and pier ±5 cm. The door opening's sides and head are invented.",
+      "evidence_class": "C3",
+      "source_ids": "S01; S05; S33; S34",
+      "related_ids": "ap-d88",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, Decision 1 and 1b, 17-18 Nov 2026; 'Room 1 stairs replaced by the detailed model', 19-20 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d83",
+      "element": "Room 4 north wall: recesses A and B, pier, ledge",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "",
+      "evidence_class": "C3",
+      "source_ids": "S01; S34",
+      "related_ids": "",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Room 4, the left (north) wall' (15 Nov 2026); Decision 2, 17 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d84",
+      "element": "Room 4 vaults and beams",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "Height ±0.03 m at a width of 4.00 m",
+      "evidence_class": "C3",
+      "source_ids": "S01; S05",
+      "related_ids": "",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, Decision 2, 17 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d85",
+      "element": "Room 4 projectors",
+      "element_role": "artwork",
+      "status": "inferred",
+      "uncertainty": "The west end of the floor projection is inferred from the projection geometry and is not seen in any source",
+      "evidence_class": "C3",
+      "source_ids": "S01; S07",
+      "related_ids": "",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, Decision 4, 17-18 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d86",
+      "element": "Room 4 pipes, conduit, floodlights, meter, radiator",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "",
+      "evidence_class": "C3",
+      "source_ids": "S01; S34",
+      "related_ids": "",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, Decision 3, 18 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d87",
+      "element": "Screen sizes",
+      "element_role": "artwork",
+      "status": "inferred",
+      "uncertainty": "A few centimetres per edge",
+      "evidence_class": "C3",
+      "source_ids": "S01; S18",
+      "related_ids": "ap-w06; ap-w07; ap-w08; ap-w15; ap-w17",
+      "related_titles": "Artificial Paradise - Singapore; Artificial Paradise - The Eden project; Wiena Wrong Landscape I; Wiena Wrong Landscape II; Natural Life",
+      "log_ref": "PROGRESS.md, 'Screens, sizes', 16 and 19 Nov 2026; 'Room 2 model, Group C', 21 Nov 2026; 'Room 2 model v11', 23 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d88",
+      "element": "Room 1 stairs: the detailed model",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "Step count inferred (7 of 9 treads visible); far wall thickness 0.43 m and crack positions inferred; bricks ±2 cm, walls and pier ±5 cm; handrail height measured against the risers",
+      "evidence_class": "C3",
+      "source_ids": "S01; S10",
+      "related_ids": "ap-d82; ap-d12",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Room 1 stairs replaced by the detailed model', 19-20 Nov 2026; commits 6014f92, 836689d (merged e0015eb)"
+    },
+    {
+      "decision_id": "ap-d89",
+      "element": "Wall and ceiling marks, Room 1: measured",
+      "element_role": "container",
+      "status": "measured",
+      "uncertainty": "Place +-3 to 5 cm (radiator marks, flakes, pits, crack) and +-30 cm along and +-20 cm out for the ceiling stain. Colour ratios read against clean wall beside each mark: ceiling stain 0.93/0.90/0.80, foot damp 0.65/0.62/0.55, flakes 0.87/0.85/0.74. The shape inside each outline is invented.",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 1 baked', 28 Nov 2026; commit 75d4e54; scripts/wall-marks.json (ids PS01, PS03-PS07, N02, N10)"
+    },
+    {
+      "decision_id": "ap-d90",
+      "element": "Wall and ceiling marks, Room 1: inferred",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "#ERROR!",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 1 baked', 28 Nov 2026; commit 75d4e54 (ids PS02, N01a, N01b, N03, N04, N06, N07, N08)"
+    },
+    {
+      "decision_id": "ap-d91",
+      "element": "Wall marks, Room 2: measured",
+      "element_role": "container",
+      "status": "measured",
+      "uncertainty": "Place +-15 cm; colour ratio 0.70/0.71/0.73 (a later test read gave 0.43, from a region that may have caught shadow: to re-measure).",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 2 baked', 28 Nov 2026; commit 4cb7af7 (id PS08)"
+    },
+    {
+      "decision_id": "ap-d92",
+      "element": "Wall marks, Room 2: inferred",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "Patch +-30 cm; chips +-10 cm; corner dirt +-40 cm (the photographs do not tell the north wall from the west wall); pier damp +-5 cm in place, its strength is inferred. Colour ratios by eye; the lamp's warm cast was not removed from them.",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 2 baked', 28 Nov 2026; commit 4cb7af7 (ids N20, N21a-c, N23, N24)"
+    },
+    {
+      "decision_id": "ap-d93",
+      "element": "Wall marks, Room 3: measured",
+      "element_role": "container",
+      "status": "measured",
+      "uncertainty": "#ERROR!",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 3 baked', 28 Nov 2026; commit c0a26ec (ids PS09, PS10, PS12)"
+    },
+    {
+      "decision_id": "ap-d94",
+      "element": "Wall marks, Room 3: inferred",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "#ERROR!",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 3 baked', 28 Nov 2026; commit c0a26ec (ids PS11, N31, N33, N34, N35, N36, N37, N39)"
+    },
+    {
+      "decision_id": "ap-d95",
+      "element": "Wall marks, Room 4: inferred",
+      "element_role": "container",
+      "status": "inferred",
+      "uncertainty": "Specks +-15 cm in height, +-50 cm along; chips and cross +-50 cm along; repair +-150 cm along the wall; the band's tint (1.25 by eye) is not measured. The photographs are underexposed.",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74; ap-d83",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 4 baked', 28 Nov 2026; commit 2d4a7a4 (ids PS13, N50a-c, N51, N52, N53)"
+    },
+    {
+      "decision_id": "ap-d96",
+      "element": "Paint character and pits on the walls",
+      "element_role": "container",
+      "status": "invented",
+      "uncertainty": "Measured in character (the sizes, the density of 4 to 6 pits per m2 and the unevenness are read from the photographs); invented in placement: no pit, speck or brush mark is tied to a place on a wall.",
+      "evidence_class": "C4",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 1 baked' to 'Room 4 baked', 28 Nov 2026; src/world/surface.js"
+    },
+    {
+      "decision_id": "ap-d97",
+      "element": "Wall marks: how they are drawn",
+      "element_role": "presentation",
+      "status": "not applicable",
+      "uncertainty": "",
+      "evidence_class": "",
+      "source_ids": "",
+      "related_ids": "ap-d75; ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 4 baked', 28 Nov 2026; scripts/make_wall_marks.mjs"
+    },
+    {
+      "decision_id": "ap-d98",
+      "element": "Marks seen in the photographs and not built",
+      "element_role": "container",
+      "status": "omitted",
+      "uncertainty": "",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d13",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 1 baked' to 'Room 4 baked', 28 Nov 2026"
+    },
+    {
+      "decision_id": "ap-d99",
+      "element": "Overlays removed from the walls",
+      "element_role": "container",
+      "status": "omitted",
+      "uncertainty": "",
+      "evidence_class": "C3",
+      "source_ids": "S01",
+      "related_ids": "ap-d74",
+      "related_titles": "",
+      "log_ref": "PROGRESS.md, 'Wall stains, Room 1 baked' (the decision at Checkpoint 0), 28 Nov 2026; commit 2d4a7a4"
     }
   ]
 }
