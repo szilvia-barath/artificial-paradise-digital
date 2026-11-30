@@ -90,3 +90,5 @@ On 30 November 2026 the live digital exhibition was tested with a real screen re
 Not changed: when the viewer opens, focus is on Close (checked); NVDA's automated run did not say "Close, button": to check by hand.
 
 Checks on the fixed build (Chromium on the GPU): smoke 2/2, keyboard 34/34, focus-mouse 59/59, screen-reader names 24/24, accessible version 29/29, reduced motion 18/18, axe 48 states with 0 violations, on-screen controls 83 of 84. The one failure, D8.1 (the size of the work in the phone viewer), fails the same way on the live site: it comes from the phone viewer change of 24 November, whose test step was not updated.
+
+Update, 30 November 2026: step D8.1 now checks the phone viewer as it has been since 24 November (the work wholly above its text, at least 300 × 260 px). `hud.mjs` passes 84 of 84.

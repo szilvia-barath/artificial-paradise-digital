@@ -408,7 +408,7 @@ for (const [name, opts, lang] of [['375 × 667, English', PHONE, 'en'], ['320 ×
 
 // ---------------- D8: on a short screen on its side the viewer shows the work and its text side
 // by side, so the work is far larger than the 167 × 146 px it had under the old stacked layout
-for (const [name, opts, minW, minH] of [['phone on its side 667 × 375', PHONE_SIDE, 340, 300], ['phone on its side 740 × 360', { ...PHONE, viewport: { width: 740, height: 360 } }, 330, 290], ['phone on its side 844 × 390', { ...PHONE, viewport: { width: 844, height: 390 } }, 360, 320], ['small phone on its side 568 × 320', { ...PHONE, viewport: { width: 568, height: 320 } }, 280, 250], ['phone upright 375 × 667 (stacked, as before)', PHONE, 340, 290], ['computer window 320 × 256 (1280 × 1024 at 400%), mouse: the work at least as large as stacked before D8 (92 × 81)', { viewport: { width: 320, height: 256 } }, 92, 81], ['computer window 341 × 192 (1366 × 768 at 400%), mouse: at least as large as before D8 (52 × 46)', { viewport: { width: 341, height: 192 } }, 52, 46]]) {
+for (const [name, opts, minW, minH] of [['phone on its side 667 × 375', PHONE_SIDE, 340, 300], ['phone on its side 740 × 360', { ...PHONE, viewport: { width: 740, height: 360 } }, 330, 290], ['phone on its side 844 × 390', { ...PHONE, viewport: { width: 844, height: 390 } }, 360, 320], ['small phone on its side 568 × 320', { ...PHONE, viewport: { width: 568, height: 320 } }, 280, 250], ['phone upright 375 × 667 (stacked; since 24 November the work stays in the upper half, wholly above its text)', PHONE, 300, 260], ['computer window 320 × 256 (1280 × 1024 at 400%), mouse: the work at least as large as stacked before D8 (92 × 81)', { viewport: { width: 320, height: 256 } }, 92, 81], ['computer window 341 × 192 (1366 × 768 at 400%), mouse: at least as large as before D8 (52 × 46)', { viewport: { width: 341, height: 192 } }, 52, 46]]) {
   const w = await openWalk(browser, { lang: 'hu', ...opts });
   const p = w.page;
   await p.evaluate(() => window.__ap.viewer.open(window.__ap.data.works.find((k) => k.id === 'w01-dresden')));
@@ -418,8 +418,9 @@ for (const [name, opts, minW, minH] of [['phone on its side 667 × 375', PHONE_S
     return { img: b('#viewer-img'), info: b('.viewer-info'), title: b('#viewer-title'), close: b('#viewer .close'), scrollW: document.documentElement.scrollWidth, vw: innerWidth };
   });
   const upright = opts.viewport.width < opts.viewport.height;
-  // upright: stacked as before (the work there already reaches 24 px under the top of the text panel)
-  const side = upright ? v.info.y > v.img.y + v.img.h / 2 && v.info.x === 0 : v.info.x >= v.img.x + v.img.w && v.info.y === 0 && v.info.h === opts.viewport.height;
+  // upright: stacked; since 24 November (a4566fd) the work is held in the upper half and ends above
+  // the text panel (before, it reached 24 px under the panel's top and was at least 340 × 290 px)
+  const side = upright ? v.info.y >= v.img.y + v.img.h && v.info.x === 0 : v.info.x >= v.img.x + v.img.w && v.info.y === 0 && v.info.h === opts.viewport.height;
   // upright the layout is as before, and Close there already reaches 8 px over the top of the work
   const clear = upright || !meets(v.close, v.img) && !meets(v.close, v.title) && v.title.x >= v.info.x && v.title.x + v.title.w <= v.info.x + v.info.w;
   step(`D8.1 Viewer, ${name}: the work at least ${minW} × ${minH} px, ${upright ? 'its text under it' : 'its text in a column beside it, the full height'}${upright ? '' : '; Close over neither the work nor the title'}; no sideways scroll`, v.img.w >= minW && v.img.h >= minH && side && clear && v.scrollW <= v.vw, `work ${show(v.img)}; text ${show(v.info)}; title ${show(v.title)}; Close ${show(v.close)}; page ${v.scrollW} px wide in ${v.vw}`);
