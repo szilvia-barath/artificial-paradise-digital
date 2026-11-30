@@ -1,6 +1,6 @@
 // Shared by the accessibility checks: start a browser that can run the 3D view without a
 // graphics card (software WebGL) and open the walk, collecting console errors.
-import { chromium } from 'playwright';
+import { chromium, firefox, webkit } from 'playwright';
 
 export const BASE = process.env.AP_URL || 'http://localhost:4173/';
 
@@ -11,7 +11,10 @@ export const BASE = process.env.AP_URL || 'http://localhost:4173/';
 export const launchOptions = () => (process.env.AP_SOFTWARE
   ? { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }
   : { channel: 'chromium', args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-gpu-rasterization'] });
-export const launch = () => chromium.launch(launchOptions());
+// AP_BROWSER=firefox or AP_BROWSER=webkit (Safari's engine, as Playwright builds it for Windows)
+// runs the same checks in another engine; steps that read Chromium's DevTools protocol cannot run there.
+export const BROWSER = process.env.AP_BROWSER || 'chromium';
+export const launch = () => (BROWSER === 'firefox' ? firefox.launch() : BROWSER === 'webkit' ? webkit.launch() : chromium.launch(launchOptions()));
 
 // A laptop with a touch screen and a mouse or trackpad (D10). Headless Chromium cannot be one
 // by itself: with touch on it reports one coarse pointer and nothing else, like a phone. So
