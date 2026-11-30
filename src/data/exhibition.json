@@ -184,7 +184,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52, ap-d110).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d08, ap-d38, ap-d39); measured (ap-d23, ap-d32, ap-d34, ap-d37, ap-d52, ap-d110); not applicable (ap-d112).",
         "aspects": [
           {
             "id": "ap-d08",
@@ -230,6 +230,11 @@
             "id": "ap-d110",
             "aspect": "Paradise Factory: the plant's place",
             "status": "measured"
+          },
+          {
+            "id": "ap-d112",
+            "aspect": "Full videos from YouTube",
+            "status": "not applicable"
           }
         ]
       }
@@ -484,7 +489,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27); not applicable (ap-d112).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -530,6 +535,11 @@
             "id": "ap-d87",
             "aspect": "Screen sizes",
             "status": "inferred"
+          },
+          {
+            "id": "ap-d112",
+            "aspect": "Full videos from YouTube",
+            "status": "not applicable"
           }
         ]
       }
@@ -574,7 +584,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d33, ap-d51); inferred (ap-d26, ap-d87); not recorded (ap-d27); not applicable (ap-d112).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -620,6 +630,11 @@
             "id": "ap-d87",
             "aspect": "Screen sizes",
             "status": "inferred"
+          },
+          {
+            "id": "ap-d112",
+            "aspect": "Full videos from YouTube",
+            "status": "not applicable"
           }
         ]
       }
@@ -1165,7 +1180,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d15, ap-d40, ap-d41, ap-d42, ap-d43, ap-d44, ap-d45, ap-d46); measured (ap-d23, ap-d32, ap-d48, ap-d49, ap-d50, ap-d51, ap-d52, ap-d79); invented (ap-d47, ap-d53, ap-d77, ap-d81).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: inferred (ap-d15, ap-d40, ap-d41, ap-d42, ap-d43, ap-d44, ap-d45, ap-d46); measured (ap-d23, ap-d32, ap-d48, ap-d49, ap-d50, ap-d51, ap-d52, ap-d79); invented (ap-d47, ap-d53, ap-d77, ap-d81); not applicable (ap-d112).",
         "aspects": [
           {
             "id": "ap-d15",
@@ -1266,6 +1281,11 @@
             "id": "ap-d81",
             "aspect": "Generative projection (removed)",
             "status": "invented"
+          },
+          {
+            "id": "ap-d112",
+            "aspect": "Full videos from YouTube",
+            "status": "not applicable"
           }
         ]
       }
@@ -1309,7 +1329,7 @@
       },
       "reconstruction": {
         "status": "",
-        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63, ap-d87, ap-d109); not recorded (ap-d27).",
+        "note": "paradata_3 gives a status per aspect, not one for the work: invented (ap-d22, ap-d53, ap-d77); measured (ap-d23, ap-d51); inferred (ap-d26, ap-d63, ap-d87, ap-d109); not recorded (ap-d27); not applicable (ap-d112).",
         "aspects": [
           {
             "id": "ap-d22",
@@ -1360,6 +1380,11 @@
             "id": "ap-d109",
             "aspect": "Works' places checked against the measurement reference",
             "status": "inferred"
+          },
+          {
+            "id": "ap-d112",
+            "aspect": "Full videos from YouTube",
+            "status": "not applicable"
           }
         ]
       }
