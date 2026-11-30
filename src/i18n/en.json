@@ -211,6 +211,7 @@
       "skip": "Accessible version of the digital exhibition (text format)",
       "href": "./text/?lang=en",
       "newTab": "(opens in a new tab)",
+      "skipLabel": "Accessible version of the digital exhibition (text format) (opens in a new tab)",
       "nameFull": "Accessible version (text format)"
     },
     "announce": {

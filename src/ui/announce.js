@@ -51,7 +51,13 @@ export function announce(text, topic = 'general') {
   text = (text || '').trim();
   if (!text) return;
   pending.set(topic, text); // a topic keeps its place in the queue when its text is replaced
-  if (!timer) timer = setTimeout(flush, Math.max(0, lastAt + GAP - performance.now()));
+  if (timer) return;
+  const wait = lastAt + GAP - performance.now();
+  // Nothing said for a second: out at the end of this task, before the frame that follows a
+  // jump (it may load pictures and keep the page busy for a few seconds). Messages from the
+  // same key press (a room and its work) still go out together.
+  if (wait <= 0) { timer = -1; queueMicrotask(flush); }
+  else timer = setTimeout(flush, wait);
 }
 
 // Drop a message that has not been read out yet (the work is no longer in front).

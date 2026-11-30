@@ -114,7 +114,11 @@ export function setupViewer(data, { onOpen, onClose, onGoto, onMedia, isMuted, f
     site.hidden = !link;
     if (link) {
       site.href = link;
-      site.textContent = `${t('viewer.artistSite')} ↗`;
+      // the arrow only shows that the link leaves the site; a screen reader would say "up-right arrow"
+      const arrow = document.createElement('span');
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = ' ↗';
+      site.replaceChildren(t('viewer.artistSite'), arrow);
     }
     // Connections: the references that name the work (links, as in the texts) and the themes
     // that lead to it (each opens the Concept page at that theme). Only for the works that

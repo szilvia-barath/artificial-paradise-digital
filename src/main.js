@@ -440,6 +440,7 @@ function pick(x, y) {
 // while walking by keyboard, and announced when it changes.
 let front = null;
 let frontAcc = 0;
+let holdFrontUntil = 0; // after a jump: the work just announced stays the work in front for a moment
 function announceFront(target, enter = true) {
   if (target === 'text') announce(t('announce.text'), 'work');
   else announce(t(enter ? 'announce.work' : 'announce.workNext', { no: target.no, title: target.title }), 'work');
@@ -448,6 +449,7 @@ function updateFront(dt) {
   frontAcc += dt;
   if (frontAcc < 0.2) return;
   frontAcc = 0;
+  if (performance.now() < holdFrontUntil) return;
   // While a panel, the viewer or the tour has the controls, the work in front stays what
   // it was: coming back to the same work is not a change and is not announced again.
   if (!controls.enabled && keyNav) return;
@@ -559,6 +561,7 @@ function stepWork(d, { focus = true, enter = true } = {}) {
   gotoWork(w);
   keyNav = true;
   front = w;
+  holdFrontUntil = performance.now() + 1500;
   announceFront(w, enter);
   if (focus) focusScene();
 }
@@ -610,7 +613,8 @@ soundAsk.addEventListener('click', (e) => {
   soundDialog.closed();
   startHintTimer();
   showGuide();
-  announceArrival();
+  // a moment after focus reaches the 3D view, so the reading of its name and the room do not cut each other off
+  setTimeout(announceArrival, 1200);
 });
 soundAsk.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') soundAsk.click();
@@ -668,7 +672,7 @@ enterBtn.addEventListener('click', () => enter());
 // stored; the choice travels in the address only. With the sound on, the question has to come
 // again (a browser starts sound only after a click or key on the page itself).
 document.addEventListener('click', (e) => {
-  const a = e.target.closest?.('a[data-i18n-attr~="href:textEdition.href"]');
+  const a = e.target.closest?.('a[data-i18n-attr*="href:textEdition.href"]');
   if (!a) return;
   const u = new URL(a.getAttribute('href'), location.href);
   if (entered && audio.muted) u.searchParams.set('sound', 'off');

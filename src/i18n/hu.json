@@ -211,6 +211,7 @@
       "skip": "A kiállítás digitális változatának akadálymentes változata (szöveges formátum)",
       "href": "./text/hu/?lang=hu",
       "newTab": "(új lapon nyílik meg)",
+      "skipLabel": "A kiállítás digitális változatának akadálymentes változata (szöveges formátum) (új lapon nyílik meg)",
       "nameFull": "Akadálymentes változat (szöveges formátum)"
     },
     "announce": {

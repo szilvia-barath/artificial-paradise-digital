@@ -2,6 +2,14 @@
 
 Run against the live site (https://artificial-paradise.netlify.app/, `main` at 345ecad) on Szilvia's laptop (Windows 11, Intel UHD 630). Not tested here: VoiceOver (needs a Mac or an iPhone), TalkBack (needs an Android phone or emulator), Safari itself (WebKit, the engine Safari is built on, stands in for it), real phones, real users.
 
+## Summary
+
+On 30 November 2026 the live digital exhibition was tested with a real screen reader and in two more browser engines, on Szilvia's Windows laptop:
+
+- **NVDA 2026.3 in Chrome and Firefox.** A script pressed the keys of the main steps of the NVDA test script and recorded every phrase NVDA spoke. Most steps worked as written: the title screen's headings, buttons and links, the sound question, Page Down and Page Up, Esc out of the viewer, the toolbar, the works list and the whole accessible version. Five problems were found and four are fixed (section 4): a second Page Down was not announced, the room or the 3D view's name was dropped on entering, Firefox missed "(opens in a new tab)" on the skip link, and an arrow was read aloud; the fifth was the test script itself, now corrected.
+- **Firefox and WebKit (Safari's engine) with the site's own checks.** No axe violations in either; reduced motion works in both; WebKit passed the smoke and accessible-version checks in full. The other failures are mostly the checks' own Chromium habits; three points are left to check by hand in Firefox and Safari (section 2).
+- **Not tested:** VoiceOver (Mac, iPhone), TalkBack (Android), real phones, the About panel and the language switch with NVDA, and people with disabilities.
+
 ## 1. NVDA (screen reader)
 
 **How.** NVDA 2026.3, the portable build of the open-source Guidepup project (`%LOCALAPPDATA%\guidepup\nvda`), driven by a script that follows the main steps of `screen-reader-test.md` and records every phrase NVDA speaks: `tests/sr/nvda-run.mjs`. Once in Chrome (Chromium 1248), once in Firefox (Playwright's build). NVDA spoke with its interface in Hungarian (Windows' language), so roles came as "gomb" (button), "párbeszédpanel" (dialog), "címsor" (heading), "jelzőpont" (landmark); below they are given in English. Speech logs: `nvda-chromium-2.json`, `nvda-firefox.json` (kept outside the repo, in the session's scratch folder).
@@ -68,3 +76,17 @@ Run against the live site (https://artificial-paradise.netlify.app/, `main` at 3
 - VoiceOver (macOS, iOS) and TalkBack (Android): need the devices.
 - NVDA by hand: the full script, including the About panel (7.1 to 7.10) and the language steps (8.x), which the automated run could not reach.
 - Real phones, a real touch-screen laptop, real users with disabilities.
+
+## 4. Fixed after the test (30 November 2026, branch `wip/nvda-fixes`)
+
+| Finding | Fix | Checked |
+|---|---|---|
+| A second Page Down in a row was not announced | The live region sends a message out at once when nothing was said for a second (it used to wait for a timer, which the jump's picture loading held up for about 2 s); the work just announced stays the work in front for 1.5 s | Five Page Downs in a row: each announced within 10 ms |
+| On entering, Chrome dropped the room, Firefox the 3D view's name | The room is said 1.2 s after focus reaches the 3D view | The room is announced 1.2 s after "Without sound"; NVDA itself not run again |
+| Firefox left "(opens in a new tab)" out of the skip link | The skip link has its whole name as `aria-label`, EN and HU | The name is set in both languages; Firefox with NVDA not run again |
+| "On the artist's website" read its arrow as "up-right arrow" | The arrow is hidden from screen readers | Checked in the markup |
+| The NVDA script's steps 1.5 and 1.7 were out of date | Corrected | |
+
+Not changed: when the viewer opens, focus is on Close (checked); NVDA's automated run did not say "Close, button": to check by hand.
+
+Checks on the fixed build (Chromium on the GPU): smoke 2/2, keyboard 34/34, focus-mouse 59/59, screen-reader names 24/24, accessible version 29/29, reduced motion 18/18, axe 48 states with 0 violations, on-screen controls 83 of 84. The one failure, D8.1 (the size of the work in the phone viewer), fails the same way on the live site: it comes from the phone viewer change of 24 November, whose test step was not updated.
