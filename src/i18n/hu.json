@@ -682,13 +682,15 @@
       {
         "h": "Mit teszteltem, és hogyan",
         "p": [
-          "Automatikusan: axe-core 4.14, Playwrighton keresztül, Chromiumban, az akadálymentes változaton (szöveges formátum) mindkét nyelven (világos és sötét módban), valamint a digitális kiállítás minden állapotában: a nyitóképernyőn, minden panelen, a hangra vonatkozó kérdésnél, a belső vezérlőknél, a Súgóban és a műnézőben, a teljes videó keretével is (a Google lejátszóját letiltva). Eredmény 2026. november 16-án: a 38 állapot egyikében sem volt hiba. Az axe nem tudta megítélni a 3D nézet vagy egy kép fölött álló szöveg kontrasztját; a 3D nézet fölötti kontrasztot ezért képernyőképeken mértem meg (lásd: Mi működik).",
+          "Automatikusan: axe-core 4.14, Playwrighton keresztül, Chromiumban, az akadálymentes változaton (szöveges formátum) mindkét nyelven (világos és sötét módban), valamint a digitális kiállítás minden állapotában: a nyitóképernyőn, minden panelen, a hangra vonatkozó kérdésnél, a belső vezérlőknél, a Súgóban és a műnézőben, a teljes videó keretével is (a Google lejátszóját letiltva). Eredmény 2026. november 30-án: a 48 állapot egyikében sem volt hiba, Chromiumban, valamint Firefoxban és WebKitben sem. Az axe nem tudta megítélni a 3D nézet vagy egy kép fölött álló szöveg kontrasztját; a 3D nézet fölötti kontrasztot ezért képernyőképeken mértem meg (lásd: Mi működik).",
           "Csak billentyűzettel: gépi tesztfutás Chromiumban az oldal betöltésétől, a Tab, Shift+Tab, Enter, Esc, Page Down, Page Up és T billentyűkkel: az ugróhivatkozás oda-vissza, minden panel, a hangra vonatkozó kérdés, a műnéző, mind a 17 mű, a tárlatvezetés, a nyelvváltó, a Súgó, a Következő mű gomb, valamint a betűbillentyűk úgy is, hogy a fókusz a 3D nézeten van, és úgy is, hogy nem. Mind a 34 lépés sikeres volt. Egy másik futás az egeret és a fókuszt ellenőrizte: az alaprajzra, az eszköztárra, a nyelvváltóra, a lábléc egy hivatkozására vagy egy Bezárás gombra kattintás után is működnek a betűbillentyűk; amíg a hangra vonatkozó kérdés nyitva van, a felső sáv sem egérrel, sem a Tab billentyűvel nem használható; ha egy panel vagy a műnéző nyitva van, nyelvváltás után is benne marad a fókusz; amíg egy panel, a műnéző vagy a hangra vonatkozó kérdés nyitva van, a böngésző elrejti a mögötte lévő oldalt a képernyőolvasók elől; a műlistából megnyitott mű bezárásakor a lista újra megnyílik, a fókusz pedig azon a művön áll; keskeny ablakban a menüből megnyitott panel bezárása után a Menü gombra kerül a fókusz; a kérdésre egérrel adott válasz után pedig a 3D nézet a billentyűzetes fókuszkeret nélkül kapja meg a fókuszt (59 lépésből 59 sikeres).",
           "Amit a képernyőolvasó megkap, Chromiumban kiolvasva abból, amit a böngésző átad neki: a 3D nézet, az alaprajz, az installációs fotók és a videólejátszók neve, a műnéző számlálója és az, amit az Előző és a Következő gomb bemond, valamint az, hogy a magyar oldalon az angol címek angolként vannak jelölve (24 lépésből 24 sikeres). Egy másik futás azt ellenőrzi, mi látszik a 3D nézet körül, egy 320 × 256 képpontos ablaktól (400%-ra nagyított oldal) laptopméretig, egérrel és érintéssel: az alaprajz alatti jelmagyarázat, az első használatkor megjelenő kártya, a Súgó, a Következő mű gomb, az érintéses tipp, a kar melletti fordítógombok, a műnéző fektetett telefonon, a nagy nagyításhoz való kis elrendezés, a tárlatvezetés feliratának első sora és a kezelőfelület színei (84 lépésből 84 sikeres).",
           "Csökkentett mozgás: 18 gépi ellenőrzés Chromiumban, a rendszerbeállítás emulálásával és anélkül. Bekapcsolt beállítással nincs szemcse, színszegély és lüktetés, a kezelőfelületen nincs animáció, a tárlatvezetés megállóról megállóra ugrik, a mozgásbillentyűk alatti kis egér nem görget, és az alaprajzon a látogatót jelző pont egy ugrás után sem nő meg.",
           "Telefonszélesség: az akadálymentes változat 375 képpont szélesen, JavaScripttel és anélkül, valamint a digitális kiállítás Chromium telefonemulációjában, állítva (375 × 667) és fektetve (667 × 375), érintéses bevitellel.",
           "Villogás: a képkockák rögzített, másodpercenként 60-as ütemben kirajzolva és cellánként összevetve. A teremváltást jelző glitch-effekt gyorsan egymást követő ugrásoknál másodpercenként akár 10-szer is villoghatott, ezért mindenkinél megszűnt. Nélküle a legtöbb mért érték 2 villanás volt egy másodperc alatt, másodpercenként hatszor lenyomott Page Down mellett.",
-          "Még nem teszteltem: képernyőolvasóval, Firefoxban és Safariban, valódi telefonon és táblagépen, valódi, 200%-os vagy nagyobb böngészőnagyítással (az ugyanekkora, CSS-képpontban mért ablakokat ellenőriztem: egy laptopot 200%-on és egy oldalt 400%-on), a YouTube és a Google Drive videólejátszójával, és fogyatékossággal élő látogatókkal."
+          "Képernyőolvasó: 2026. november 30-án az NVDA képernyőolvasó (2026.3-as verzió) Windowson, Chrome-ban és Firefoxban, gépi vezérléssel végigment a tesztforgatókönyvem fő lépésein, és rögzítettem, amit bemondott: a nyitóképernyő, a hangra vonatkozó kérdés, a Page Down és a Page Up, a műnéző, az eszköztár, a műlista és az akadálymentes változat. Négy hibát talált, ezeket javítottam: egy közvetlenül következő második Page Down után nem hangzott el bemondás; belépéskor a terem vagy a 3D nézet neve elmaradt; Firefoxban az ugróhivatkozás nem mondta be, hogy új lapon nyílik meg; és egy nyíl is felolvasásra került. A futás nem jutott el A kiállításról panelig és a nyelvváltóig, és a javításokat az NVDA-val még nem hallgattam meg újra.",
+          "Más böngészők: 2026. november 30-án a gépi ellenőrzések Firefoxban és WebKitben, a Safari motorjában is lefutottak. Az axe egyikben sem talált hibát, és a csökkentett mozgás mindkettőben működik.",
+          "Még nem teszteltem: VoiceOverrel és TalkBackkel, magában a Safariban (a motorját, a WebKitet teszteltem), valódi telefonon és táblagépen, valódi, 200%-os vagy nagyobb böngészőnagyítással (az ugyanekkora, CSS-képpontban mért ablakokat ellenőriztem: egy laptopot 200%-on és egy oldalt 400%-on), a YouTube és a Google Drive videólejátszójával, és fogyatékossággal élő látogatókkal."
         ]
       },
       {
@@ -707,7 +709,7 @@
       {
         "h": "Ismert hiányosságok",
         "p": [
-          "Az élő bemondásokat csak szövegként ellenőriztem. Még nem tudni, hogyan olvassa fel őket egy képernyőolvasó a digitális kiállításban, és azt sem, hogy a magyar oldalon angolként jelölt címekhez angol hangra vált-e.",
+          "Az élő bemondásokat eddig csak egy gépi futás során hallottam, az NVDA-val, Chrome-ban és Firefoxban. Még nem tudni, hogyan olvassa fel őket a VoiceOver és a TalkBack, és azt sem, hogy egy képernyőolvasó a magyar oldalon angolként jelölt címekhez angol hangra vált-e.",
           "A T, M, E, W, A, S, D betűbillentyűk és a nagyítás billentyűi csak akkor működnek, ha a 3D nézeten van a fókusz, ahogy a WCAG 2.1.4 kéri; a fókusz a nézetre kattintva vagy a Tab billentyűvel vihető rá. Nem kapcsolhatók ki és nem állíthatók át.",
           "A művekhez nincs leírás arról, mit ábrázolnak, a videókhoz pedig nincs felirat, átirat vagy audionarráció. Az akadálymentes változat minden mű adatait, helyét és a művész szövegét adja meg.",
           "Érintőképernyős telefonon a digitális kiállítás 3D nézete képernyőolvasóval nem használható. Az akadálymentes változat igen.",
@@ -717,13 +719,14 @@
           "A 3D nézet fölötti kontrasztot Chromiumban készült képernyőképeken mértem, a legvilágosabb fal előtt, nem minden fal előtt. A tárlatvezetés felirata, a nézet közepén lévő művet megnevező sor, a körülnézésről szóló és az érintéses tipp, az első használatkor megjelenő kártya és a nagyítás kijelzője ugyanazon a sötét, áttetsző alapon áll, de ezeket nem mértem. Az 1. és a 2. terem falán lévő kiállítási szövegek lapjait nem mértem.",
           "Érintőképernyős laptopon, amelyhez egér vagy érintőpad is tartozik, a digitális kiállítás a számítógépes kezelőfelületet mutatja (a képernyőn megjelenő billentyűket és a láblécet), az egérrel körül lehet nézni és műveket lehet megnyitni, és az érintés is működik. Ezt olyan Chromiumban ellenőriztem, amelyet úgy állítottam be, hogy egy ilyen laptop válaszait adja, valódi gépen nem. Egy ilyen laptopon a gombok megtartják a számítógépes méretüket, mert a böngésző az egeret jelzi fő mutatóeszközként: az eszköztár gombjai 32 képpont magasak, nem 44 × 44 képpontosak, mint telefonon vagy táblagépen.",
           "Érintőképernyőn néhány hivatkozás még kicsi. 760 képpontnál szélesebb ablakban (például táblagépen) a lábléc hivatkozásai 13 képpont magasak, a panelek szövegében lévő hivatkozások pedig bármilyen ablakszélességnél soronként 17-20 képpont magasak.",
-          "Amíg a fókusz a YouTube- vagy a Google Drive-lejátszóban van, az Esc nem zárja be a műnézőt, mert a böngésző a billentyűket a lejátszó keretében tartja: a Tab vagy a Shift+Tab ismételt lenyomásával ki lehet lépni a lejátszóból, és utána az Esc működik, vagy a Bezárás gomb bezárja a műnézőt."
+          "Amíg a fókusz a YouTube- vagy a Google Drive-lejátszóban van, az Esc nem zárja be a műnézőt, mert a böngésző a billentyűket a lejátszó keretében tartja: a Tab vagy a Shift+Tab ismételt lenyomásával ki lehet lépni a lejátszóból, és utána az Esc működik, vagy a Bezárás gomb bezárja a műnézőt.",
+          "Safariban a Tab billentyű átugorja a hivatkozásokat, hacsak a Safari beállításaiban nincs bekapcsolva, hogy a Tab minden elemet kiemeljen; az Option+Tab így is, úgy is eléri őket."
         ]
       },
       {
         "h": "Tervezett",
         "p": [
-          "A tér hangos leírása (audionarráció). Teszt az NVDA képernyőolvasóval, Windowson."
+          "A tér hangos leírása (audionarráció). Kézi teszt az NVDA képernyőolvasóval, Windowson, valamint tesztek a VoiceOverrel és a TalkBackkel."
         ]
       },
       {
@@ -737,6 +740,6 @@
         }
       }
     ],
-    "updated": "A nyilatkozat kelte: 2026. november 29."
+    "updated": "A nyilatkozat kelte: 2026. december 21."
   }
 }

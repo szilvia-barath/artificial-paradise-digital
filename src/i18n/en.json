@@ -684,13 +684,15 @@
       {
         "h": "What was tested, and how",
         "p": [
-          "Automated: axe-core 4.14 through Playwright in Chromium, on the accessible version (text format) in both languages (light and dark) and on the digital exhibition in each of its states: the title screen, every panel, the sound question, the controls inside, Help and the artwork viewer, also with the frame of the full video (with Google's player blocked). Result on 16 November 2026: no violations in any of the 38 states. axe could not judge the contrast of text that lies over the 3D view or a picture; I measured the contrast over the 3D view in screenshots instead (see What works).",
+          "Automated: axe-core 4.14 through Playwright in Chromium, on the accessible version (text format) in both languages (light and dark) and on the digital exhibition in each of its states: the title screen, every panel, the sound question, the controls inside, Help and the artwork viewer, also with the frame of the full video (with Google's player blocked). Result on 30 November 2026: no violations in any of the 48 states, in Chromium and also in Firefox and WebKit. axe could not judge the contrast of text that lies over the 3D view or a picture; I measured the contrast over the 3D view in screenshots instead (see What works).",
           "Keyboard only: a scripted run in Chromium from page load, with Tab, Shift+Tab, Enter, Esc, Page Down, Page Up and T: the skip link and back, every panel, the sound question, the viewer, all 17 works, the tour, the language switch, Help, the Next work button, and the letter keys with and without focus on the 3D view. All 34 steps passed. Another run checked the mouse and focus: after a click on the floor plan, the toolbar, the language switch, a footer link or a Close button, the letter keys still work; while the sound question is open, the bar at the top cannot be used with the mouse or with Tab; with a panel or the viewer open, focus stays in it when the language is switched; while a panel, the viewer or the sound question is open, the browser hides the page behind it from screen readers; closing a work opened from the list of works brings the list back on that work; in a narrow window, closing a panel opened from the menu puts focus on the Menu button; and after the sound question is answered with the mouse, the 3D view has focus without the keyboard frame (59 of 59 steps).",
           "What a screen reader is given, read in Chromium from what the browser passes to it: the names of the 3D view, the floor plan, the installation photos and the video players, the viewer's count and what its Previous and Next say, and the English titles marked as English on the Hungarian page (24 of 24 steps). Another run checks what is on screen around the 3D view, from a window of 320 × 256 pixels (a page at 400% zoom) to laptop size, with a mouse and with touch: the key under the floor plan, the first-use card, Help, the Next work button, the touch hint, the turning buttons by the stick, the artwork viewer on a phone on its side, the small layout for high zoom, the first line of the tour caption and the colours of the interface (84 of 84 steps).",
           "Reduced motion: 18 automated checks in Chromium, with the system setting emulated and without it. With it there is no grain, no colour fringes, no pulsing and no animation in the interface, the tour jumps from stop to stop, the mouse under the walking keys does not roll its wheel and the dot that marks you on the floor plan does not swell after a jump.",
           "Phone width: the accessible version at 375 pixels, with and without JavaScript, and the digital exhibition in Chromium's phone emulation, upright (375 × 667) and on its side (667 × 375), with touch.",
           "Flashing: frames drawn at a fixed 60 a second and compared cell by cell. The glitch effect that marked a room change could flash up to 10 times a second when jumps followed each other quickly, so it is removed for everyone. Without it, the most measured was 2 flashes in a second, with Page Down pressed six times a second.",
-          "Not tested yet: any screen reader, Firefox and Safari, real phones and tablets, real browser zoom at 200% or more (windows of the same size in CSS pixels were checked: a laptop at 200% and a page at 400%), the YouTube and Google Drive video players, and visits by people with disabilities."
+          "Screen reader: on 30 November 2026 the NVDA screen reader (version 2026.3) on Windows went through the main steps of my test script in Chrome and in Firefox, driven by a script, and what it said was recorded: the title screen, the sound question, Page Down and Page Up, the artwork viewer, the toolbar, the list of works and the accessible version. It found four problems, which are fixed: a second Page Down in a row was not announced; on entering, the room or the 3D view's name was cut off; in Firefox the skip link did not say that it opens in a new tab; and an arrow was read aloud. The run did not reach the About panel or the language switch, and the fixes have not been heard with NVDA again yet.",
+          "Other browsers: on 30 November 2026 the automated checks also ran in Firefox and in WebKit, the engine Safari is built on. axe found no violations in either, and reduced motion works in both.",
+          "Not tested yet: VoiceOver and TalkBack, Safari itself (its engine, WebKit, was tested), real phones and tablets, real browser zoom at 200% or more (windows of the same size in CSS pixels were checked: a laptop at 200% and a page at 400%), the YouTube and Google Drive video players, and visits by people with disabilities."
         ]
       },
       {
@@ -709,7 +711,7 @@
       {
         "h": "Known gaps",
         "p": [
-          "The live announcements were checked as text only. How a screen reader reads them in the digital exhibition is not known yet, nor whether it switches to an English voice for the titles marked as English on the Hungarian page.",
+          "The live announcements have been heard only in an automated run with NVDA, in Chrome and Firefox. How VoiceOver and TalkBack read them is not known yet, nor whether a screen reader switches to an English voice for the titles marked as English on the Hungarian page.",
           "The letter keys T, M, E, W, A, S, D and the zoom keys work only while the 3D view has focus, which is what WCAG 2.1.4 asks; a click on the view or Tab gives it focus. They cannot be switched off or changed.",
           "The works have no descriptions of what they show, and the videos have no captions, transcripts or audio description. The accessible version gives each work's data, its place and the artist's text.",
           "On a touch phone the 3D view of the digital exhibition cannot be used with a screen reader. The accessible version can.",
@@ -719,13 +721,14 @@
           "The contrast over the 3D view was measured in Chromium screenshots facing the brightest wall, not in front of every wall. The tour caption, the line that names the work in front of you, the drag hint and the touch hint, the first-use card and the zoom readout sit on the same dark glass but were not measured. The exhibition text sheets drawn on the walls of Room 1 and Room 2 were not measured.",
           "On a laptop with a touch screen and a mouse or trackpad, the digital exhibition shows the computer's controls (the on-screen keys and the footer), the mouse looks around and opens works, and touch works as well. I checked this in Chromium set up to answer like such a laptop, not on a real one. On such a laptop the buttons keep their computer size, since the browser reports the mouse as the main pointer: the toolbar's are 32 pixels high, not the 44 by 44 pixels they have on a phone or tablet.",
           "On a touch screen some links are still small. In a window wider than 760 pixels (a tablet, say) the footer's links are 13 pixels tall, and the links in the text of the panels are 17 to 20 pixels tall per line, at any width.",
-          "Esc does not close the viewer while focus is inside the YouTube or Google Drive player, because the browser keeps the keys inside the player's frame: Tab or Shift+Tab, pressed until focus leaves the player, gets out of it, and then Esc works, or the Close button closes the viewer."
+          "Esc does not close the viewer while focus is inside the YouTube or Google Drive player, because the browser keeps the keys inside the player's frame: Tab or Shift+Tab, pressed until focus leaves the player, gets out of it, and then Esc works, or the Close button closes the viewer.",
+          "In Safari, Tab skips links unless \"Press Tab to highlight each item\" is switched on in Safari's settings; Option+Tab reaches them either way."
         ]
       },
       {
         "h": "Planned",
         "p": [
-          "An audio description of the space. A test with the NVDA screen reader on Windows."
+          "An audio description of the space. A test by hand with the NVDA screen reader on Windows, and tests with VoiceOver and TalkBack."
         ]
       },
       {
@@ -739,6 +742,6 @@
         }
       }
     ],
-    "updated": "Statement of 29 November 2026"
+    "updated": "Statement of 21 December 2026"
   }
 }
